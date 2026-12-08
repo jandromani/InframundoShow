@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-07T23:01:31.239Z",
+  "updated_at": "2026-12-08T08:18:32.091Z",
   "mode": "live-deterministic",
   "disclaimer": "Research/simulation indices, not probabilities, forecasts or intelligence assessments.",
   "dimensions": [
@@ -20,9 +20,9 @@
   ],
   "global": {
     "risk": 79,
-    "shipping_stress": 62,
-    "energy_stress": 71,
-    "trade_stress": 55,
+    "shipping_stress": 64,
+    "energy_stress": 73,
+    "trade_stress": 56,
     "political_stress": 42
   },
   "countries": {
@@ -43,7 +43,7 @@
       "pressure": 23,
       "max_front": 61,
       "stability_live": 63,
-      "economy_live": 69,
+      "economy_live": 70,
       "political_event_pressure": 0,
       "next_political_event": null,
       "m49": "724",
@@ -134,7 +134,7 @@
       "stability": 63,
       "influence": 96,
       "fronts": 2,
-      "pressure": 71,
+      "pressure": 72,
       "max_front": 81,
       "stability_live": 61,
       "economy_live": 90,
@@ -165,8 +165,8 @@
       "military": 79,
       "stability": 46,
       "influence": 68,
-      "fronts": 5,
-      "pressure": 42,
+      "fronts": 4,
+      "pressure": 47,
       "max_front": 81,
       "stability_live": 43,
       "economy_live": 36,
@@ -183,7 +183,7 @@
       ],
       "trade_dependency_risk": 0,
       "energy_dependency_risk": 0,
-      "dependency_coverage": 4
+      "dependency_coverage": 3
     },
     "ISR": {
       "name": "Israel",
@@ -585,7 +585,7 @@
       "fronts": 6,
       "pressure": 26,
       "max_front": 63,
-      "stability_live": 29,
+      "stability_live": 30,
       "economy_live": 34,
       "political_event_pressure": 0,
       "next_political_event": null,
@@ -619,7 +619,7 @@
       "fronts": 6,
       "pressure": 24,
       "max_front": 63,
-      "stability_live": 68,
+      "stability_live": 69,
       "economy_live": 54,
       "political_event_pressure": 0,
       "next_political_event": null,
@@ -887,37 +887,6 @@
       "energy_dependency_risk": 0,
       "dependency_coverage": 0
     },
-    "GBR": {
-      "name": "United Kingdom",
-      "flag": "🇬🇧",
-      "coord": [
-        -2,
-        54
-      ],
-      "m49": "826",
-      "region": "Europe",
-      "power": 45,
-      "economy": 50,
-      "energy_security": 50,
-      "military": 45,
-      "stability": 55,
-      "influence": 45,
-      "fronts": 6,
-      "pressure": 18,
-      "max_front": 34,
-      "stability_live": 55,
-      "economy_live": 50,
-      "aliases": [
-        "united kingdom",
-        "united kingdom of great britain and northern ireland",
-        "great britain",
-        "britain",
-        "british"
-      ],
-      "trade_dependency_risk": 11.4,
-      "energy_dependency_risk": 0.7,
-      "dependency_coverage": 6
-    },
     "ITA": {
       "name": "Italy",
       "flag": "🇮🇹",
@@ -1037,6 +1006,30 @@
       "trade_dependency_risk": 0,
       "energy_dependency_risk": 0,
       "dependency_coverage": 1
+    },
+    "GBR": {
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "coord": [
+        -2,
+        54
+      ],
+      "m49": "826",
+      "region": "Europe",
+      "power": 45,
+      "economy": 50,
+      "energy_security": 50,
+      "military": 42,
+      "stability": 55,
+      "influence": 43,
+      "fronts": 5,
+      "pressure": 18,
+      "max_front": 34,
+      "stability_live": 55,
+      "economy_live": 50,
+      "trade_dependency_risk": 11.4,
+      "energy_dependency_risk": 0.7,
+      "dependency_coverage": 5
     },
     "COG": {
       "name": "Congo",
@@ -2061,13 +2054,13 @@
         "domestic-politics"
       ],
       "vector": {
-        "diplomatic": 68,
-        "military": 37,
+        "diplomatic": 69,
+        "military": 38,
         "territorial": 93,
-        "trade": 54,
-        "energy": 56,
-        "domestic": 91,
-        "information": 78
+        "trade": 55,
+        "energy": 58,
+        "domestic": 92,
+        "information": 79
       },
       "restraints": {
         "economic_interdependence": 64,
@@ -2076,58 +2069,76 @@
         "deterrence": 48
       },
       "score": 61,
-      "trend": -1,
-      "gearwatch_pressure": 15.2,
+      "trend": 0,
+      "gearwatch_pressure": 18.2,
       "gearwatch_impacts": [
-        {
-          "id": "DIESEL_REFINING_CRISIS",
-          "label": "Diesel / refining crisis",
-          "score": 30,
-          "state": "WATCH",
-          "delta": -1,
-          "pressure": 5.5
-        },
         {
           "id": "GLOBAL_REFINANCING_STRESS",
           "label": "Global refinancing stress",
-          "score": 37,
-          "state": "WATCH",
-          "delta": 11,
-          "pressure": 4.7
-        },
-        {
-          "id": "EUROPE_STRATEGIC_AUTONOMY",
-          "label": "European strategic autonomy",
-          "score": 23,
-          "state": "DORMANT",
-          "delta": -3,
-          "pressure": 2.8
+          "score": 50,
+          "state": "ARMING",
+          "delta": 13,
+          "pressure": 6.3
         },
         {
           "id": "LNG_REROUTING",
           "label": "LNG rerouting",
-          "score": 11,
+          "score": 28,
+          "state": "WATCH",
+          "delta": 17,
+          "pressure": 5.7
+        },
+        {
+          "id": "DIESEL_REFINING_CRISIS",
+          "label": "Diesel / refining crisis",
+          "score": 23,
           "state": "DORMANT",
-          "delta": -9,
-          "pressure": 2.2
+          "delta": -7,
+          "pressure": 4.2
+        },
+        {
+          "id": "EUROPE_STRATEGIC_AUTONOMY",
+          "label": "European strategic autonomy",
+          "score": 16,
+          "state": "DORMANT",
+          "delta": -7,
+          "pressure": 2
         }
       ],
       "drivers": [
         "territorial 93",
-        "domestic 91",
-        "information 78",
-        "GearWatch: Diesel / refining crisis 30",
-        "GearWatch: Global refinancing stress 37",
+        "domestic 92",
+        "information 79",
+        "GearWatch: Global refinancing stress 50",
+        "GearWatch: LNG rerouting 28",
         "Comtrade: bilateral import dependence up to 14.7%",
         "Comtrade: HS27 energy-import dependence up to 20.2%"
       ],
-      "summary": "Latest relevant signal: Morocco: From assumed “strategic partner” to a real threat extending beyond Spain and endangering regional security and stability - وكالة الأنباء الصحراوية",
+      "summary": "Latest relevant signal: Moroccan departures from Ceuta surge after Socialist election defeat - Brussels Signal",
       "news": [
+        {
+          "title": "Moroccan departures from Ceuta surge after Socialist election defeat - Brussels Signal",
+          "source": "Brussels Signal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWDBwaEhKejFwaG9ybl9pRjhadXEteVZhVmpOTWwwTjdrdlE0WXpCREdCVEJzM1lwSnhYQnU1MzA1UDBJYnlaS0xlS0FtcnlCdUFUSW9EX04ySXM1QnloWThtc3h1a0pjdHdVbEpYZkNMS215WVZIcjFHMDhMWXVvenVXV2Z2RDFZVTR4em9OMkxtX0hhSFJGY3NQZ1ZOZElwdnphWDFB?oc=5",
+          "seen": "2026-12-07T04:00:57.000Z"
+        },
         {
           "title": "Morocco: From assumed “strategic partner” to a real threat extending beyond Spain and endangering regional security and stability - وكالة الأنباء الصحراوية",
           "source": "وكالة الأنباء الصحراوية",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fdkRNU3pCMHAwaGtGRlppdzJQVmQ5d3p1blRCUGxOU1B2QnZFdWp2YmFXRWFTcVFEbXNKQmVmVVhkejB2MDBxclV3S0VTZFZNaFFaREZHOTFmVFpYTnc?oc=5",
           "seen": "2026-12-06T19:15:58.000Z"
+        },
+        {
+          "title": "Morocco Is The Primary External Threat To Spain’s Security! - الشروق أونلاين",
+          "source": "الشروق أونلاين",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHhoUThTMEtSOG5RYlQ5Wmo3LU92TjR2aXlsZS1NOVdwVGxKTGhyS25laE9uU0ZyUzZfeG1UZFlnVzFOUHdHd0VhVWNqeXVjRkVxNEt6N2hxaElkYjdiM2hDTGFnWnNjcmZPTm5uNGpiX0RvZ0YyUG5adi1wckF2T2ExTmh2cExHNmh3LWpXUndTUQ?oc=5",
+          "seen": "2026-12-06T17:48:27.000Z"
+        },
+        {
+          "title": "Spanish Media Await Congratulations From Morocco Amid Feijoo’s Anti-Rabat Rhetoric - Morocco World News",
+          "source": "Morocco World News",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRzdVY0FoOWZQVkxpSlJhcnNveS1YY3c0am5wdlI1cC1wd2JCM252dU9KZ1Qtc0VVVGNVRk1ISU16ekV1QkE0VDVfY3ZrSWRHbVBLZDRwQmZIWllLd3pCaU1FSkZsdEdPWFR5Y2taN1NVdmNBNWcyQWF6clFscTQxc2hQUXh1OFlFdnAxNEhNNWFYY1FrVk5hX0FxUVJoeGxYS2hHLXI0cGx6aXQ3QmswUnhvLTlQeG5BajlJMTdVb0FQZ3dxZUJsQzhn?oc=5",
+          "seen": "2026-12-06T14:16:44.000Z"
         },
         {
           "title": "Ceuta and Melilla for the 2027 Eclipse: Accessible Bases - https://www.thetraveler.org/",
@@ -2140,45 +2151,21 @@
           "source": "Morocco World News",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0ZWRFlZV0pyZEROUnlfLXBGWlFpcHJhcjRWRFZPNVlRY1l2UExra2lCdXNvZXZaeW1xNGNORE85UG55QUhnZGJvUWFYdURKVXpJTWtXYVEwUTZ5OVNvT3pBQ2JXNDZXeGFTbmJHUVhFbjRDNU4ydGIxQ3VNYXEyM1NxYnJfeWY4VmFmcTYzdF9paEFPSGh1QXVjNE9NMEtQUnJUYnprNWZUQUNMbVVYWXloMURlVl85VWc?oc=5",
           "seen": "2026-12-05T18:14:35.000Z"
-        },
-        {
-          "title": "The shift to the right in Spain following 29 November: Rabat’s strategic advantages vis-à-vis Feijóo’s future government - Atalayar",
-          "source": "Atalayar",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNWDhTSGRBQzg2S1hSSFdIMFRsdVRFODhycWdhMlNDVHd4U0tCQ2Z1TjVoMWlLb0dnNXJycjNiQlNVdGpOVV9yekNXZzlSZms2Z1BrclNIektsU0xJWm9YNEZlU1JXeVBDMUI0MUVYSmFaWE1INmtjbWJpUHJDamRsUEh2OTFvTHhaU3B3cmtCQUFiaWdRa0JiVFFLU241SkI3ZDJsZmxXa0xFRmxVcFA1RmRHeUhJZzRDazVlemZPNDIydkREOXdaX0VyTU9YZkRwVzBVbEF1QXNNSGJPTW45cUhTd2hpMWlzcm1SY2pfX19XUUpfYnBNY2o5ZENHc05fTDZnSW1oc0tPRzBQ?oc=5",
-          "seen": "2026-12-05T15:00:00.000Z"
-        },
-        {
-          "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta - TVP World",
-          "source": "TVP World",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkctWUhJYkNTNE1Ga0V4WnVQWlVfbnVCVTBXaDNjdlM3endTa0xrbFRsQ0lzLW9vdmdWR3NCbE9Ub2E0ZXRKaE9Ib2FpSVNlX1FtaGZtM25DUTJ4dnhKN1hGM0pjRHVXdXRLTzB6azdsRUkxQ2xQOE45LV95dmYtM0o1bjZHVHM?oc=5",
-          "seen": "2026-12-05T14:10:00.000Z"
-        },
-        {
-          "title": "Police identify 62 Moroccan agents in Ceuta before border surge - RUSSPAIN.com",
-          "source": "RUSSPAIN.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXlwYzRlbHZWR1ZzWEZtVFlLUXdGVVVHTENRZDJRU0ZKRm5TeHlXT3JTbjREcEpJOHJIVkFsNWtkdlNPVWRjR0tIckhYSkxHRTdqNlF1b2Y4VW1EeFVWTnhjQVdhanU1UU5PLUYwRl9zai01dzJ6VlhTUlJTZk9MMVZmSXF3RzUzQjJ5WHNWQnpJTV9KYzd0ZUY1RnUyUQ?oc=5",
-          "seen": "2026-12-05T11:43:01.000Z"
-        },
-        {
-          "title": "Moroccan court sentences three over Melilla crossing attempt - RUSSPAIN.com",
-          "source": "RUSSPAIN.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWHVqWHFCUGhiZVBOVllPd3R1ZE43WEhfTkNHV2xBcmZUZzhUZXBHY2Rud1RjOXA5OUlVZGxMUkUyakxXWUVZOXJfR21zZWxTMk1IcHZ0TDN2VkNTWlJKRUFINm85THVGcGVmbG01S3pjbi1MN0puZWRTb3NJaFhMN0xIZnRHZlBYTkcwV2hlV2VIbWtPNU5YdkxB?oc=5",
-          "seen": "2026-12-05T11:12:01.000Z"
         }
       ],
-      "scan_articles": 7,
-      "sensor_status": "fallback-memory",
+      "scan_articles": 6,
+      "sensor_status": "fresh",
       "sensors": {
-        "google_news": 0,
+        "google_news": 43,
         "gdelt": 0
       },
       "bot_moves": [
         "Spain: DIVERSIFY_TRADE — Reduce bilateral exposure before coercion becomes costly."
       ],
       "news_quality": {
-        "before": 7,
-        "accepted": 7,
-        "dropped": 0,
+        "before": 10,
+        "accepted": 6,
+        "dropped": 4,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -2195,7 +2182,7 @@
         "period": "2025",
         "coverage": 1,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.295Z"
       }
     },
     {
@@ -2210,13 +2197,13 @@
         "energy"
       ],
       "vector": {
-        "diplomatic": 82,
-        "military": 62,
-        "territorial": 79,
-        "trade": 50,
-        "energy": 59,
-        "domestic": 53,
-        "information": 61
+        "diplomatic": 84,
+        "military": 63,
+        "territorial": 83,
+        "trade": 51,
+        "energy": 60,
+        "domestic": 55,
+        "information": 62
       },
       "restraints": {
         "economic_interdependence": 22,
@@ -2225,57 +2212,69 @@
         "deterrence": 68
       },
       "score": 62,
-      "trend": -1,
+      "trend": 0,
       "gearwatch_pressure": 0,
       "gearwatch_impacts": [],
       "drivers": [
-        "diplomatic 82",
-        "territorial 79",
-        "military 62"
+        "diplomatic 84",
+        "territorial 83",
+        "military 63"
       ],
-      "summary": "Latest relevant signal: Sahrawi Resilience Photo Exhibition at UN Extended After Failed Moroccan Obstruction - الإذاعة الجزائرية |",
+      "summary": "Latest relevant signal: The Diplomatic Tightrope: Somalia, Western Sahara, and the Somaliland Question - FTL Somalia",
       "news": [
         {
-          "title": "Sahrawi Resilience Photo Exhibition at UN Extended After Failed Moroccan Obstruction - الإذاعة الجزائرية |",
-          "source": "الإذاعة الجزائرية |",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nRXB0ZlRRUDdHeUU2RFMwYkotOXc2c0poUl9VUE8xVy00cFFjTzJ4SWFMQ1p4V0s1S2x6OGI4dmdDd3dEZG9iTTV4WnZKUmFKbWQzVQ?oc=5",
-          "seen": "2026-12-06T17:00:00.000Z"
+          "title": "The Diplomatic Tightrope: Somalia, Western Sahara, and the Somaliland Question - FTL Somalia",
+          "source": "FTL Somalia",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbHpGOHNxX0NzbTNuSmJtSW5VeHBhY2Y3TDktVG00OW1Nb1hzTW11al9JTUQ2MzU1Y0lrYzZZU3dTV3VMWGpFVEw3andYN3ZLdlNzNTVLTDVRLTNaX0xGd1VoNElnLVhnSU9qYS1Cd19rdGNaM3NVcnRNQU5nbzdSUjlBMlpMQzlRX3dVTGpMWjZRR3dlRVpFajhsaDVMZEt6?oc=5",
+          "seen": "2026-12-08T08:03:05.000Z"
         },
         {
-          "title": "Black March: Remembering the Moroccans Algeria Betrayed, Expelled in 1975 - Morocco World News",
-          "source": "Morocco World News",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOTRaeW5zWW1URkd4R0JnZlVWTTViQWJIb3FKb3Qxc3E3ajF3ZXZNREJaX0RYbXZjOGItaFhZRGxrQnJqSVJ1Ym5xX2Q5bU5qRGFubFh2alRkdlFXRFVRb3NvVzZ4YXNQOVp5YVdpb0lmNFRBVERsZDZNTXVVWlk5UjBjQkc3eXhia241MTlGemp4WWNBbkwyMmFjMklqUWNIM2xSakdJVnRBdmFFN01PaHlsRkJySFpnUkUzdg?oc=5",
-          "seen": "2026-12-05T16:05:38.000Z"
+          "title": "Kenya backs UN resolution on Western Sahara self-determination - The Eastleigh Voice",
+          "source": "The Eastleigh Voice",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVy1nMlRmdW5KUlpQRkxYT3NhWlJtNFJYSWtyYUFxVGZ5NUROWUpzbnVrejJSWl9zQW15UHVyaWsydmo2NU5yeWk3d3NfM2tBSlZRUE1RTGN2cHRBVndwM2wwclVsNG42VC1zYzRIZVFRd1NrcWdIZ1llM2MyZFRSMUJ0cW43RFJNNnJBeUVLT0FqeDd6WmhwTl85TXdabWVVQzVnYm4wSkt5UW8?oc=5",
+          "seen": "2026-12-08T06:33:22.000Z"
         },
         {
-          "title": "UN Western Sahara Mission Ends After 35 Years as Polisario Mobilises - Military Africa",
-          "source": "Military Africa",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGNTelZONjc3WnhVMVBQSFBrTVdNNC10MmZ4SE5LTWNLVDJabDJfVEJOUmNzenpVTEprT1JXcEZtZHdhLVRQeENWbDBtd1F2dmVkRVdlaGNieDdoazBjbHBnLVN6R09YSGFlU1NMZkpIRlRIR1VYLTByWTRJeEhVSHZPVnNTeFNFQkJlODk2NFNCMWc2?oc=5",
-          "seen": "2026-12-05T06:15:00.000Z"
+          "title": "Mauritania fears becoming a frontline in Morocco–Polisario conflict - Escudo Digital",
+          "source": "Escudo Digital",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlpWVWJVWVJHMXFGLUppRGhNNlpDOXFEV3NDeUNINVE2elVRN2lmZUlMell2RHhpY0VjU2pXcU9JZmNOSnYzWVdiNnprOUo0M0dUSHZmYkFvNlBzSjA5elZpVDVpMzlQN3FmMk9BNkxsZnItd1dISmp4cHZTT3JBbkF4NnNiSHp4ODg3U3R1bHNkY2t6Tk1aT2pBYmlfN205ZGIxY3ZPdmRMUXJmZEYtdU9iZ3U5UHgy?oc=5",
+          "seen": "2026-12-08T05:10:02.000Z"
         },
         {
-          "title": "UNESCO listing of Algerian zellige revives Morocco dispute - Muslim Network TV",
-          "source": "Muslim Network TV",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMnpZa0ozN1pKbGdEbTF6SlRXSElQOF9VRzJxaElLdTZWcGxEN0pEbTBFY1hHbjNBeHdvX1pmdV9pS0JvMEVyQjBmVnRGNjJROW5ZbVBBRll2WGhQX1dJN1RrR0dnTG1NYW5DQ1FmODNyMnhFekFvUU5rcGYxVVE3eWJFNGNHMFpOd0diUllnNHBkUQ?oc=5",
-          "seen": "2026-12-04T21:51:17.000Z"
+          "title": "South Africa circulates Polisario memorandum to UN Security Council members - HESPRESS English - Morocco News",
+          "source": "Morocco News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmVaYXNIUDhpc2V6MVFPcm5OS2xBT25JVllSbnRmVWs1bXF3by05QnNneGdIeFRPTVR0VmlVMWg1bDJ5Wml0Q0R2LWRJWjFsUzZQS3JpamgtZkdYdlJRNnFERGZDRFFQTDdHSjZPb1VwN1lMZldLa1VxNEk5QXRPXy1fRG5nYmxLZHhGSmlyUmlfVmRuel9qYTZLdDFjQ1EyeWZHRkQwX0lZbVRlSTJfaA?oc=5",
+          "seen": "2026-12-07T16:48:51.000Z"
         },
         {
-          "title": "Le Pen sides with Morocco on Western Sahara · Near East News - Yakın Doğu Haber",
-          "source": "Yakın Doğu Haber",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkb2NLT01Dd1FIYno1NjB6QVJveXh5TEE3SjN6UDFvdGpjWnZvNktMRm1IbTFYTmZXNk9BQktBMUhCYTI5MUtXZVI5a2ZRMkp2dV9yaEpjS1hjOU9vUndkRjU4U1A0cktxMG9JR1FkOFVnSGRBY2tZUXp4a3lyQQ?oc=5",
-          "seen": "2026-12-04T20:47:07.000Z"
+          "title": "Western Sahara: What's next for the Sahrawi people after the end of the UN mission? - DW.com",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOFJFa1ROSjF2RFdheTFjRDRCQnZxMW9yZ3U4dGlERUt1Q2lIQURpNnYxMFhSMVVjQ2JvdUZRT0pBUmE5VVlRSVlOOXJSSE55bWxXZUtaTDZEa3dJbDE1alhfNVlYTFJGRENHZ3VySWhTQ20tZnUzcFFYT2s4N0QtS1YybXp0cEQ0LUtkR09JSlTSAZABQVVfeXFMUDhSRWtUTkoxdkRXYXkxY0Q0QkJ2cTFvcmd1OHRpREVLdUNpSEFEaTZ2MTBYUjFVY0Nib3VGUU9KQVJhOVVZUUlZTjlyUkhOeW1sV2VLWkw2RGt3SWwxNWpYXzVZWExSRkRDR2d1ckloU0NtLWZ1M3BRWE9rODdELUtWMm16dHBENC1LZEdPSUpU?oc=5",
+          "seen": "2026-12-07T15:06:39.000Z"
         },
         {
-          "title": "Zellige mosaic row puts Unesco in the middle of Morocco-Algeria rivalry - BBC",
-          "source": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kOU1RbkdMcXpiajhTVmFNbkFFd0FXNXM4QVRXY0hsZ3N3eWpNVlBrNU44dTMtTWdGc1dVY3VDMTctVS04U3N4bWUtQ2tudVltaFF5elNKNHIxR2M?oc=5",
-          "seen": "2026-12-04T16:52:39.000Z"
+          "title": "Western Sahara: the first foreign challenge that will put to the test the future Spanish government - Diari ARA",
+          "source": "Diari ARA",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNG5lYldQTHByZGhDb29aYXZQZ1F3dHZJV0ZnbFRXSVNZTXFGS3NfZFBrVFlNODJQVXRlbzhldnQ4ajFQNkY3dURyb3F6LW9vQkZSV21ibDVVQ0JOMFhQSzdUdl9jdWk4bUNrcmtfajloM1VxXzRHaTAyV2M3S2U0MEdGZVJTSTJ4U0g1RTE5Y0tBWmNSek9FSXRBM3I1SHgwbjJJdF9HeXd5ZElFMWgtV19nNWp3LWNnYnlnVWpTZzFpS0FBNU1HZDBkQXhGaHprOVc4TzRfZ0M?oc=5",
+          "seen": "2026-12-07T06:08:13.000Z"
+        },
+        {
+          "title": "Morocco and Algeria clash over zellige mosaic art after UNESCO heritage listing - 3News",
+          "source": "3News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxekZmVXFPSTljVnp4dnQ3WGpfMkczRV9UU19BOVFyVWpVUzVKZTJUSFFWMGU2VlpTeERiMzlXUUk4bzNNUVI4VEdXX2ZsSXlBdXpSbkVWcTdZVmxtZ3lWV2wtdVppQVZYWUFjZDJzd3Y1MnpXNEwwTm91VQ?oc=5",
+          "seen": "2026-12-07T05:18:15.000Z"
+        },
+        {
+          "title": "The Russian veto that left the Polisario without MINURSO - Atalayar",
+          "source": "Atalayar",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYk1IMTR5MTZoVE9fTGJYNUkxQVVlNUNkUWhmQWRhNTgwXzZJUjNCTGVqQUdma29YT2pvaEswLUhtZVpiSmhISTFVNk00d2xlSWpxeWpQZ3BFSmlncHBhVkw4bmtpME1DYjNfVU43TnRiZUpmZVpIMVF5X2Y4N3hfRFlRZ1E3d1RpbkZKaHFkdXZObnVRSUtkdG5WdF9RdnVDTEdHT2xxSFkyUmJVZnlodDkySHFPQU9USUpEVEFpSjFUUVBkeTIzU3pNT2RkSkljVXpYREpR?oc=5",
+          "seen": "2026-12-07T00:47:33.000Z"
         }
       ],
-      "scan_articles": 6,
-      "sensor_status": "fallback-memory",
+      "scan_articles": 8,
+      "sensor_status": "fresh",
       "sensors": {
-        "google_news": 0,
+        "google_news": 50,
         "gdelt": 0
       },
       "bot_moves": [
@@ -2283,9 +2282,9 @@
         "Algeria: DIVERSIFY_TRADE — Reduce bilateral exposure before coercion becomes costly."
       ],
       "news_quality": {
-        "before": 6,
-        "accepted": 6,
-        "dropped": 0,
+        "before": 10,
+        "accepted": 8,
+        "dropped": 2,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -2302,7 +2301,7 @@
         "period": "2025",
         "coverage": 1,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -2321,11 +2320,11 @@
       "vector": {
         "diplomatic": 99,
         "military": 99,
-        "territorial": 38,
+        "territorial": 39,
         "trade": 99,
         "energy": 99,
-        "domestic": 73,
-        "information": 85
+        "domestic": 74,
+        "information": 86
       },
       "restraints": {
         "economic_interdependence": 16,
@@ -2340,41 +2339,41 @@
         {
           "id": "CRUDE_TANKER_DISLOCATION",
           "label": "Crude tanker dislocation",
-          "score": 39,
-          "state": "WATCH",
-          "delta": -4,
-          "pressure": 7.3
-        },
-        {
-          "id": "DIESEL_REFINING_CRISIS",
-          "label": "Diesel / refining crisis",
-          "score": 30,
-          "state": "WATCH",
-          "delta": -1,
-          "pressure": 5.5
+          "score": 45,
+          "state": "ARMING",
+          "delta": 6,
+          "pressure": 8.4
         },
         {
           "id": "NUCLEAR_FUEL_SOVEREIGNTY",
           "label": "Nuclear fuel sovereignty",
-          "score": 50,
+          "score": 74,
           "state": "ARMING",
-          "delta": 5,
-          "pressure": 5.4
+          "delta": 24,
+          "pressure": 8
+        },
+        {
+          "id": "LNG_REROUTING",
+          "label": "LNG rerouting",
+          "score": 28,
+          "state": "WATCH",
+          "delta": 17,
+          "pressure": 5.7
         },
         {
           "id": "PRODUCT_TANKER_TONMILES",
           "label": "Product tanker ton-miles",
-          "score": 28,
+          "score": 29,
           "state": "WATCH",
-          "delta": 11,
-          "pressure": 4.6
+          "delta": 1,
+          "pressure": 4.8
         },
         {
           "id": "CHEAP_DRONE_SCALING",
           "label": "Cheap-drone scaling",
           "score": 36,
           "state": "WATCH",
-          "delta": 10,
+          "delta": 0,
           "pressure": 4.3
         }
       ],
@@ -2382,11 +2381,47 @@
         "diplomatic 99",
         "military 99",
         "trade 99",
-        "GearWatch: Crude tanker dislocation 39",
-        "GearWatch: Diesel / refining crisis 30"
+        "GearWatch: Crude tanker dislocation 45",
+        "GearWatch: Nuclear fuel sovereignty 74"
       ],
-      "summary": "Latest relevant signal: Iran Offers to Reopen Strait of Hormuz in 2 Days if US Meets 7 Demands; CIA Chief Signals Tougher Blockade Pressure - Pragativadi",
+      "summary": "Latest relevant signal: Iran links Hormuz reopening to US steps, insists war deal include Lebanon - Region - World - Ahram Online",
       "news": [
+        {
+          "title": "Iran links Hormuz reopening to US steps, insists war deal include Lebanon - Region - World - Ahram Online",
+          "source": "Ahram Online",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWXdEb3NNRnE0WFVpU1diUGFpOHpCc1V0VlVYUFozc2NUUFpWdURTS2pMSDd6MjRZdWpsd1NjRG8waDZySUR5Ymt1cjNOY0MwLW9tMm5DQ0p1UGRvOTN5d2lnQmxrUk9LbVp1TTY0LTBCQUlHMlBQejBLYzNVZXJsMnlBRnAta1lNLVZNSHVnaVlBcEZ2OTdpclE1TU5CNHlpbVYxclltZTJhRmlCWnpfbXp3?oc=5",
+          "seen": "2026-12-08T06:38:09.000Z"
+        },
+        {
+          "title": "LNG tanker hit by projectile, catches fire near Oman in Hormuz Strait, UKMTO says - The Express Tribune",
+          "source": "The Express Tribune",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFhjRFNUZ0FBdlFaaGhSekc1dk8wOWJOdVVDYmlGSXF3eHJHZ0h6Y2NMT0pNc0JUTl9GbU5kUWhFazh1MWpVM0N1UFZLOFdWTTRuRmpzdDEyNjQyOG1QMG9wZFVVRzJ6bUVrcHNfZzY0QTRibllMNGhiSDJBekpjY1VxaFpMbktTc21veWk5Z0ozTmdxbDlGLUhJWFNXOE5ZaHJxdE5wekgwbklHczRyWGdQbk1LRk0?oc=5",
+          "seen": "2026-12-08T05:25:01.000Z"
+        },
+        {
+          "title": "Iran is ready to reopen the Strait of Hormuz. - Vietnam.vn",
+          "source": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tYkwxR0xnaFdrT0JOTEZ5YmFqU1lIV09UX1pzZWxqQ3IzT24wd3VsSEdhSEVMUUtDdTdCVjkteGRBdW1URk1yQmR4czBCZGNBZ0hONFFkWEdHLTl1YU9PN3BPWExpcVlySkZsY013?oc=5",
+          "seen": "2026-12-08T05:24:44.000Z"
+        },
+        {
+          "title": "Iranian Lawmaker Says U.S. Sanctions Drove Up Transportation Costs, Foreign Ministry Spokesman Rejects Claims - NewsCord",
+          "source": "NewsCord",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQX2NuRmNGaTA4VU14cG9lZ2JjWGYzdWJacDUxOHMwRnhuWVl4NndYNnVTVEZfRHI5MlpybjFKSnhpQUMxQkVtSkMyN1BSNzhEMEgwRkxIMUpSWTkxSHR3YUxIZ2lwUlA5NTQyQURWVjA2Y0w0R2xiRzNhMTdId2VGZnoyN25mOTVjazBvcERBN0FiUTR0dUlhSVp1TXdUS01vVVdLUnIxV3dlaW96bk5zUG5JVTVCb044VW9DLTZib1JJYzFhamJYN2dVLXZ1UHhCQVp1TUdlbmVoZkxCc1Jxdg?oc=5",
+          "seen": "2026-12-08T05:21:21.000Z"
+        },
+        {
+          "title": "Iran: US launches fresh strikes as hostilities flare again - DW.com",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWNFQTNYTzU5VkMwWjJocU5TQ3JwYzd4ZEFFV01sU21xREt6R19pZ0Z0YVdoV3ZyQWZ3aEptRFM3aVozMVU1U1g0OXFYWkdGZTBqUzUwdEtjMkhfZmkydk9VSGtBMzFzUUloM1BNVjl4NWJoeDhrOW1XbW04VDAxSldJVHY2empRQlMzQzdySWtRNlBZ0gGUAUFVX3lxTE45R2NyMUYtdVBUdFhQVk9YeTVqdWxZR0lDNXpIOE9YSVJrY254V1MxYTZud1E4VDFTazlROVZKd1BxcUNPdHpZQUx3X0xwajNnZ3lYN09McFNkeEY1SE9kM1VrU2cxaV8yR09McjlvcEN4V1ZpZnhZOTU1NVZiN2N4eUN3cDl2M1ZxaFhDZmFWR0ZqdGE?oc=5",
+          "seen": "2026-12-08T02:30:24.000Z"
+        },
+        {
+          "title": "Iran war live: Iran’s supreme leader has not authorised nuclear talks with US - Arabian Business",
+          "source": "Arabian Business",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+          "seen": "2026-12-08T00:18:59.000Z"
+        },
         {
           "title": "Iran Offers to Reopen Strait of Hormuz in 2 Days if US Meets 7 Demands; CIA Chief Signals Tougher Blockade Pressure - Pragativadi",
           "source": "Pragativadi",
@@ -2400,43 +2435,13 @@
           "seen": "2026-12-07T14:43:30.000Z"
         },
         {
-          "title": "Iran says US sanctions won't raise diplomatic leverage - Geo News",
-          "source": "Geo News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUW1LZ3FicHZVU2dJdjV5LWFvcU9FNzZRbGNZYUMzUDRZOExCeGJsVlJmUDVudFhsWTVMc1hzck5POHY0MjJYMXFKUGVfc1dnS0E5S091bkM5d1ZObjFwS3RaSy1MaXdlSkg3S0ZkUU80N19DT3Z0SEJOWTV5WVhLVzVwR2FrWlpQN2gxbnZQVQ?oc=5",
-          "seen": "2026-12-07T12:33:00.000Z"
-        },
-        {
-          "title": "Iran says US sanctions won't raise diplomatic leverage - Business Recorder",
-          "source": "Business Recorder",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WQTZXZE0xMXVoY0F1a0JoZVNoa1RsVVdnXzhHUmFmTkxtZFZlNU81Z3J3Q1UwSHhUUERZekNQNEdhQ3VxZzdiYWw2cTZnMzN6N28tU2dB0gFWQVVfeXFMTlZBNldkTTExdWhjQXVrQmhlU2hrVGxVV2dfOEdSYWZOTG1kVmU1TzVncndDVTBIeFRQRFl6Q1A0R2FDdXFnN2JhbDZxNmczM3o3by1TZ0E?oc=5",
-          "seen": "2026-12-07T10:56:47.000Z"
-        },
-        {
-          "title": "'Ball is in America's court': Iran ready to reopen Strait of Hormuz in two days, but sets conditions - The Times of India",
-          "source": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOODVsc3ZZdUc2YnI4Mzh6OW90OG15djJ4ZzhIMU1ZNW1IckxnQV9HNk1tWGtTNFEyZHBOVXFSWFpMMnNzMzdwakQ4T1lkYWVzazBIY2w0OGcyZGdmTWwxMVB6REVwVzVDTmVwR3dmWUJ3RWo1d3I4ZURTLUNYVDVsdDRHN25UR1VCSElHVDd6U09Yd0JCc29xdW05VzUxS2VJNmhveXZSSnlyTDFtdjZBTWV0TUk4WV9ocU91WWZNNTJiMzZWdmNEQ1FlRGIxQ2FRRlNaU1F0VW16a1VvNUUxcWlYOFFWR0x2SXF4aC1Tb0Z6UHhlY1BCWUtmSnhXU09ydldVb3hR0gGLAkFVX3lxTE9ZRTduZjdHdlMyMjVzTlZaTEtseDVJOEpYVXVmVUl4cTQzMWIzVlJKMmhMNzZDYTVSMThqZ0lIT0cwVWRsSEMwX21uRjVTQnZrLTRfMFpKUl9hc0dudWNrOVF3RzB3ZnZiS1JmU19ZRmoxbGh0S3NhOUJYeHRjZGhGajFSV2I3a2tONEQ3NEtIZ0V5STMtbkY2Um1ZQkhQN25ObnpURUhIQTZqcmNOclVxY3Y4SEJSZ0duaE1Hd0FaOV9jaGJHZkdfQ09XY3RKWlYxMkVoUEoyX09VQ0lBSnhPbVFjSUoySXY3dExhVnBKYlpQVmFiSUd0MVlKN180Zi1EaGlnOHg4SlNlVQ?oc=5",
-          "seen": "2026-12-07T07:53:00.000Z"
-        },
-        {
-          "title": "Hormuz reopening in 2 days? Iran's 7 conditions to US - NewsBytes",
-          "source": "NewsBytes",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmZvSnNaVVdhMFROUExtbkhqaE4zMjN4ajEzVWx3bEpGOW5qYXllVUpocU9YRFFNQUpvdEswOXNSWkNKTkhQaGJ1SEUzZ28yVnUxOWRRbU5QN0RhamVKanJIenVCM0xvMGwtUk9kRVBDSmdPdjRZN01nN3VwOUR1aUJ6d0tMQnVFVEVNVUg2Z2VhZlYwYTd6aHYtSEk?oc=5",
-          "seen": "2026-12-07T07:52:42.000Z"
-        },
-        {
-          "title": "Iran says it plans new Gulf ‘exclusion zone’, threatens US with new missiles - DD News",
-          "source": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR3VPMDZ6LV80OHdGTXAwaXJCVlhxaVRzMEx3T043cDRrTEJpUk9lQ1NxZ2FTNHduaF9kTW5tcnRzVkE4S0RWczhRMmhvN3ZMQ2ZROS02UzhGNWkzdzB6YnJpS2ZLd3EyVDdZS3RWbWhkd3FqUGdBY01iZXlNcVhORGdrdlVmNl9OMmRRNGJTb2hhOVlMVmtFTVczaXptVGJi?oc=5",
-          "seen": "2026-12-07T07:50:26.000Z"
-        },
-        {
-          "title": "Hormuz reopening in two days? Iran lays out seven conditions for US - The Economic Times",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT21QS0N5TkJMS1Zqb3dYM2dJc0JBQnlJUHJKRXE5YXc1Vkk4MG5rNEc1bWdtS3ZEUWttZmhON0dzbElPdVRZWGRSblVQR2xfcnNWNW8xSXN1dU42cVBhTDczMXNwMU00ZG43SG9qUTBJTFRJNmhtNjQ0T0kwOHJ5RnpXSk9SaE9HeW94X0dVUW5RUDJPZndXRHpKUjc0czhjaUgxejMzUmJtZWtGU0VhUmp1WmNUdGlzUGlMTEJ1M3dKSnpkMTl4N0N3ZWJoQdIB0wFBVV95cUxNOHBFejhNMXZrcjlzcnp5UUZvRXYyQ0JiMm5FcU93UTU3ZjJtWmpwbTJGUDN4YU5TOTZMYzVwVTE5dEJWSkNsN080MENFckpuOFV3LXpVbTFfRTlkY3lMT0NZSVlYSUlQQ3VMcmNGcDdxclVncmNCVEpwMzhyWW01X2VfMFpOWVlHclI3cTRIWTNYdTFac0tLNjVGT0RZNWZlTVpDcDJiVlVxRVhSTjdKRVpKWXZZc3VwUUdZMVl3WGlOeFkwbk9hdFlJQTRGbi1UeUJN?oc=5",
-          "seen": "2026-12-07T07:17:35.000Z"
+          "title": "Iran announces tough decision on Strait of Hormuz: Warning to vessels attempting unauthorised passage - TodayPress.tv",
+          "source": "TodayPress.tv",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0wtb3BtdzA0Tk5WNlpDTlV1cFBOVDNBbUs3QzV5eGZGTFlIWGtmNmp1Nm1XWEwyUjBxMnlUcXIyN3NRZkc0OW5ZQkpSQTZLYi1yQXhubVlzTHNwS1pGc3lYdkdGVU14RXZicTkzY0hjbGhsSkRYd2NRbUs5MVBaVC04bmdWVGlpYkh6blN5eU51b1pibGdhbmw5cmdJQXh5WkFaTktWZzMtRnhiZlhBZDBpUUVzWkJaT0pKMnJ1Nl9hN2x6ZWVtcnVaUQ?oc=5",
+          "seen": "2026-12-07T13:00:00.000Z"
         }
       ],
-      "scan_articles": 8,
+      "scan_articles": 9,
       "sensor_status": "fresh",
       "sensors": {
         "google_news": 49,
@@ -2448,8 +2453,8 @@
       ],
       "news_quality": {
         "before": 10,
-        "accepted": 8,
-        "dropped": 2,
+        "accepted": 9,
+        "dropped": 1,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -2468,7 +2473,7 @@
         "regional-power"
       ],
       "vector": {
-        "diplomatic": 98,
+        "diplomatic": 99,
         "military": 99,
         "territorial": 42,
         "trade": 92,
@@ -2489,61 +2494,73 @@
         {
           "id": "CRUDE_TANKER_DISLOCATION",
           "label": "Crude tanker dislocation",
-          "score": 39,
-          "state": "WATCH",
-          "delta": -4,
-          "pressure": 7.3
+          "score": 45,
+          "state": "ARMING",
+          "delta": 6,
+          "pressure": 8.4
         },
         {
           "id": "PRODUCT_TANKER_TONMILES",
           "label": "Product tanker ton-miles",
-          "score": 28,
+          "score": 29,
           "state": "WATCH",
-          "delta": 11,
-          "pressure": 4.6
+          "delta": 1,
+          "pressure": 4.8
         },
         {
           "id": "CHEAP_DRONE_SCALING",
           "label": "Cheap-drone scaling",
           "score": 36,
           "state": "WATCH",
-          "delta": 10,
+          "delta": 0,
           "pressure": 4.3
         },
         {
-          "id": "ROCKET_MOTOR_SHORTAGE",
-          "label": "Rocket motor bottleneck",
-          "score": 29,
-          "state": "WATCH",
-          "delta": 1,
-          "pressure": 3.7
+          "id": "ARSENAL_DEPLETION",
+          "label": "Arsenal depletion / replenishment",
+          "score": 24,
+          "state": "DORMANT",
+          "delta": 5,
+          "pressure": 4.3
         },
         {
-          "id": "ENERGETICS_SHORTAGE",
-          "label": "Energetics / explosives shortage",
+          "id": "OIL_SERVICE_CAPEX_SECOND_WAVE",
+          "label": "Oil-service CAPEX second wave",
           "score": 29,
           "state": "WATCH",
-          "delta": 6,
-          "pressure": 3.5
+          "delta": -1,
+          "pressure": 3.3
         }
       ],
       "drivers": [
+        "diplomatic 99",
         "military 99",
-        "diplomatic 98",
         "trade 92",
-        "GearWatch: Crude tanker dislocation 39",
-        "GearWatch: Product tanker ton-miles 28"
+        "GearWatch: Crude tanker dislocation 45",
+        "GearWatch: Product tanker ton-miles 29"
       ],
-      "summary": "Latest relevant signal: Eisenkot would support joint US-Israeli attack on Iran: party - Arab News",
+      "summary": "Latest relevant signal: Iran accuses US, Israel of using IAEA inspections to spy on nuclear sites - Türkiye Today",
       "news": [
         {
-          "title": "Eisenkot would support joint US-Israeli attack on Iran: party - Arab News",
-          "source": "Arab News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWFsSTRqTXdfYWJnOFkxbFpvY0xxMGhYUHhabndaY1B1eUpNOTcwMWRmcTJhLXAzaVFvdUpzeVNUbWVHWERMYmVaZklLQ011Q2NpZjdzZUdPazRaZ0NDcXhGQmdiX2wwbWtmQ01nSmV6bEJiTXdCY0lhZDhOM2w4NzVlNlpfNlpOZ19OUm5sRVA1bG1QaE5tcWZXVEM0OXUyRmNMektSQkc?oc=5",
-          "seen": "2026-12-07T09:40:30.000Z"
+          "title": "Iran accuses US, Israel of using IAEA inspections to spy on nuclear sites - Türkiye Today",
+          "source": "Türkiye Today",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmtMeU5yd3dIclBTZ3lhd3BjckQ3Qi1mbEtuZ3dGZDRFSmJuQXIwYmxNQVFLeWRDYTU2enNCUGJWNTJlc1dMVi0wbDVCLW43c2p1SlBqWXNWU2p5VHFqVUlESDEzZm9fa3U4d3lHUUZiQmVBN01oRUQ4QUNhREY4b2ZSdVJfMFVUMlVMbHNhMmZEd051YVhnaWlmdmZKemM3cVRRSW1VZHNVQkllQ2RpZ3ZCSnA2eVk?oc=5",
+          "seen": "2026-12-08T07:13:57.000Z"
+        },
+        {
+          "title": "China condemned US-Israeli attacks on Iran and urged a diplomatic solution - ABNA English",
+          "source": "ABNA English",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzJOWW16Y0YxcEVQcUowNzJIOVplUnhqUkdzTmxwN3JMOXVTZXNic0o4dmo1RWJnUzhYaXNaeUZ3Mm9rN0pGdWFoUG9qTmZQbHVkQTFPczd4Y3lzWmFyVldUMHF5ODlpS2VIYTEtSUFQVFZvcjRMLU9aTnhEcW9YMlpEQ083SDFWUTY3SVFzY1FXanBPWm5DWGVWa21sbmphNUE?oc=5",
+          "seen": "2026-12-08T05:57:00.000Z"
+        },
+        {
+          "title": "Would Eisenkot take Israel back to war with Iran? - Iran International",
+          "source": "Iran International",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBranE2RDE4S3lqUEVPUXF5dXlTNkI1R3p4ZnFia1pzQVNWRmpvakpRaTk2N2FCSVBrZUFUZmIyQ0g4c2MxTTFUM09uVlp3MEZXc2c?oc=5",
+          "seen": "2026-12-07T22:38:00.000Z"
         }
       ],
-      "scan_articles": 1,
+      "scan_articles": 3,
       "sensor_status": "fresh",
       "sensors": {
         "google_news": 50,
@@ -2554,8 +2571,8 @@
       ],
       "news_quality": {
         "before": 10,
-        "accepted": 1,
-        "dropped": 9,
+        "accepted": 3,
+        "dropped": 7,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -2572,7 +2589,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -2589,10 +2606,10 @@
       ],
       "vector": {
         "diplomatic": 93,
-        "military": 96,
+        "military": 97,
         "territorial": 99,
-        "trade": 73,
-        "energy": 51,
+        "trade": 74,
+        "energy": 53,
         "domestic": 79,
         "information": 88
       },
@@ -2604,58 +2621,64 @@
       },
       "score": 84,
       "trend": 0,
-      "gearwatch_pressure": 20.7,
+      "gearwatch_pressure": 25.5,
       "gearwatch_impacts": [
-        {
-          "id": "JAPAN_CARRY_UNWIND",
-          "label": "Japan carry unwind",
-          "score": 56,
-          "state": "ARMING",
-          "delta": 14,
-          "pressure": 5.9
-        },
         {
           "id": "RARE_EARTH_MAGNET_SHORTAGE",
           "label": "Rare-earth magnets",
-          "score": 35,
-          "state": "WATCH",
-          "delta": 2,
-          "pressure": 5.3
-        },
-        {
-          "id": "ROBOTICS_DECOUPLING",
-          "label": "Robotics decoupling",
-          "score": 43,
-          "state": "WATCH",
-          "delta": -1,
-          "pressure": 3.6
-        },
-        {
-          "id": "UNDERWATER_SECURITY",
-          "label": "Mine / underwater security",
-          "score": 15,
-          "state": "DORMANT",
-          "delta": -15,
-          "pressure": 2.2
+          "score": 50,
+          "state": "ARMING",
+          "delta": 15,
+          "pressure": 7.5
         },
         {
           "id": "LNG_REROUTING",
           "label": "LNG rerouting",
-          "score": 11,
-          "state": "DORMANT",
-          "delta": -9,
-          "pressure": 2.2
+          "score": 28,
+          "state": "WATCH",
+          "delta": 17,
+          "pressure": 5.7
+        },
+        {
+          "id": "JAPAN_CARRY_UNWIND",
+          "label": "Japan carry unwind",
+          "score": 43,
+          "state": "WATCH",
+          "delta": -13,
+          "pressure": 4.5
+        },
+        {
+          "id": "UNDERWATER_SECURITY",
+          "label": "Mine / underwater security",
+          "score": 27,
+          "state": "WATCH",
+          "delta": 12,
+          "pressure": 4
+        },
+        {
+          "id": "ROBOTICS_DECOUPLING",
+          "label": "Robotics decoupling",
+          "score": 29,
+          "state": "WATCH",
+          "delta": -14,
+          "pressure": 2.4
         }
       ],
       "drivers": [
         "territorial 99",
-        "military 96",
+        "military 97",
         "diplomatic 93",
-        "GearWatch: Japan carry unwind 56",
-        "GearWatch: Rare-earth magnets 35"
+        "GearWatch: Rare-earth magnets 50",
+        "GearWatch: LNG rerouting 28"
       ],
-      "summary": "Latest relevant signal: Taiwan Working With US to Investigate Transshipment of AI Servers to China - NTD News",
+      "summary": "Latest relevant signal: Taiwan tracks 10 Chinese ships, 3 military aircraft - Taiwan News",
       "news": [
+        {
+          "title": "Taiwan tracks 10 Chinese ships, 3 military aircraft - Taiwan News",
+          "source": "Taiwan News",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83OXJQUVI3Y3AyVXRRNHlmXzRLcUNYeXRRd2hIdmdRbFZqTXA4eEZFWW9JRjJwSUFoc1haUU52QnZmVWN5YVJCaDEtTHpwckFUUVJyellSb0U?oc=5",
+          "seen": "2026-12-08T02:22:47.000Z"
+        },
         {
           "title": "Taiwan Working With US to Investigate Transshipment of AI Servers to China - NTD News",
           "source": "NTD News",
@@ -2665,7 +2688,7 @@
         {
           "title": "Taiwan is too critical to be a trade chip with China - The Hub | More Signal. Less Noise.",
           "source": "The Hub | More Signal. Less Noise.",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEF4ajJ0NXdLQzJxNnFIa1dtVVZOdDI5TjRwOGpzcFBKMUgzSGNlb2pEZVhydXdIQzBPS1A5NkNrT2otVExsY2RQMWF1ZFpEX25fdENuM1pySER5bWdocEdLN1o2NGRCNTFxbXRyMXJTQzE2VlZiU1VEWUo1LUk0YjVKTklXb3RQaDZ6eXlwNEltb1l0RWZud3BaLXhEWVZVcUFDVWUzSzk2QkRWQVo2NklNbzQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbW83TThUbE9KTzA4eGxNMnlaajBSUHJCUnI4ZUZ3Z0NNeE9Hc2pVU3lhZ1hvZWFQejdQam45WWU4WktralBib1BpblpVVHlvRHJqOVd2a0dXSGR6akZkWHV4ekg0MFZuUFNjb2dFSi1VcGh4a2hlVTgtRktRbEpGWW4zUmlULXlPakE?oc=5",
           "seen": "2026-12-07T08:00:24.000Z"
         },
         {
@@ -2681,10 +2704,10 @@
           "seen": "2026-12-07T07:20:00.000Z"
         }
       ],
-      "scan_articles": 4,
+      "scan_articles": 5,
       "sensor_status": "fresh",
       "sensors": {
-        "google_news": 36,
+        "google_news": 34,
         "gdelt": 0
       },
       "bot_moves": [
@@ -2693,8 +2716,8 @@
       ],
       "news_quality": {
         "before": 10,
-        "accepted": 4,
-        "dropped": 6,
+        "accepted": 5,
+        "dropped": 5,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -2711,7 +2734,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -2728,11 +2751,11 @@
       ],
       "vector": {
         "diplomatic": 70,
-        "military": 67,
+        "military": 69,
         "territorial": 26,
         "trade": 99,
-        "energy": 51,
-        "domestic": 71,
+        "energy": 52,
+        "domestic": 72,
         "information": 77
       },
       "restraints": {
@@ -2741,60 +2764,78 @@
         "security_cooperation": 24,
         "deterrence": 86
       },
-      "score": 61,
-      "trend": 0,
-      "gearwatch_pressure": 26.3,
+      "score": 62,
+      "trend": 1,
+      "gearwatch_pressure": 30,
       "gearwatch_impacts": [
-        {
-          "id": "JAPAN_CARRY_UNWIND",
-          "label": "Japan carry unwind",
-          "score": 56,
-          "state": "ARMING",
-          "delta": 14,
-          "pressure": 5.9
-        },
         {
           "id": "NUCLEAR_FUEL_SOVEREIGNTY",
           "label": "Nuclear fuel sovereignty",
-          "score": 50,
+          "score": 74,
           "state": "ARMING",
-          "delta": 5,
-          "pressure": 5.4
+          "delta": 24,
+          "pressure": 8
         },
         {
           "id": "RARE_EARTH_MAGNET_SHORTAGE",
           "label": "Rare-earth magnets",
-          "score": 35,
-          "state": "WATCH",
-          "delta": 2,
-          "pressure": 5.3
+          "score": 50,
+          "state": "ARMING",
+          "delta": 15,
+          "pressure": 7.5
         },
         {
           "id": "GLOBAL_REFINANCING_STRESS",
           "label": "Global refinancing stress",
-          "score": 37,
+          "score": 50,
+          "state": "ARMING",
+          "delta": 13,
+          "pressure": 6.3
+        },
+        {
+          "id": "JAPAN_CARRY_UNWIND",
+          "label": "Japan carry unwind",
+          "score": 43,
           "state": "WATCH",
-          "delta": 11,
-          "pressure": 4.7
+          "delta": -13,
+          "pressure": 4.5
         },
         {
           "id": "ROBOTICS_DECOUPLING",
           "label": "Robotics decoupling",
-          "score": 43,
+          "score": 29,
           "state": "WATCH",
-          "delta": -1,
-          "pressure": 3.6
+          "delta": -14,
+          "pressure": 2.4
         }
       ],
       "drivers": [
         "trade 99",
         "information 77",
-        "domestic 71",
-        "GearWatch: Japan carry unwind 56",
-        "GearWatch: Nuclear fuel sovereignty 50"
+        "domestic 72",
+        "GearWatch: Nuclear fuel sovereignty 74",
+        "GearWatch: Rare-earth magnets 50"
       ],
-      "summary": "Latest relevant signal: How do Americans see China? A survey of US attitudes - Brookings",
+      "summary": "Latest relevant signal: AI demand pushes China's trade surplus to $1.16 trillion - Today.Az",
       "news": [
+        {
+          "title": "AI demand pushes China's trade surplus to $1.16 trillion - Today.Az",
+          "source": "Today.Az",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NclNnYzhtLW90YjZHNWttQVpFX2t5Q0txejRmeTJhYlViTHpOeVNVZDA2MG1BLXF0cXJOSUFRWmNQZDRJRk4zbFdzbXVqSkpWTG5GZjUwajc?oc=5",
+          "seen": "2026-12-08T06:42:00.000Z"
+        },
+        {
+          "title": "China’s Trade Surplus Hits Record $1.16 Trillion as Exports Stay Strong - The China-Global South Project",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTDI1VE5nYUtWYlRxUC1HUjdUWGMxaVV4aWJPYmE0Rzl4eFJQQ2NkZkVmTVhNc0NILUFCTjJqM0FZeUpGLU5MT3FqVE1sU3FyYUVFSGtyVnM1eXZNLXA2eW45SXpRLTRqTzhSSkVQcWpicmpsRlFXNDEzRUZHb1UyUlhUUi0wQlgwUHVyXzdjWQ?oc=5",
+          "seen": "2026-12-08T04:50:05.000Z"
+        },
+        {
+          "title": "ASEAN’s real challenge is industrial competitiveness, not US tariffs - ThinkChina",
+          "source": "ThinkChina",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUNkc29lLTk1RllxUmIxS3hJMFlQLXMybkkydE5JdldpTDBDR25qd0J5dUFEUUNTcEx5VFp1TnFwR2VEUHV3MmlKMmZ5TldmYklDcldNbnliWW5sOEZJTXhDS0hGR2lYdlZjZWxQaXlQNFdEWEs3clBGbDl5R015MGY5QThNY05Xa3E2ZG5VWGtQME03V3pzeTQ4NmM5Wlk?oc=5",
+          "seen": "2026-12-08T03:46:51.000Z"
+        },
         {
           "title": "How do Americans see China? A survey of US attitudes - Brookings",
           "source": "Brookings",
@@ -2812,15 +2853,9 @@
           "source": "Google News",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeHZhYUhJb0JneEZRdnpuYmY4cGlCSzRuZlAxeWk1UEVLa29UYWI0QUt3UmJfbGpzM09LU0R0QmtndUlYQ2hYNXY4SUJpVUE0QWtPR2F5SHJNWXZzRW9EWlF4N3NUSTRfWjBndjRhSUQzRUxQRFZfN1RVVVJmUjBRVkF1TWM?oc=5",
           "seen": "2026-12-04T18:39:08.000Z"
-        },
-        {
-          "title": "That Nagging K-Shaped Divergence - China-US Focus",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORGFHdFdfNnNRWW55MHdYYmh6UHVVR0o3MV9SSGdQVWd2Qnp4VG5ZYXpwTmVJWUxuWi1iX3lTXzRFcWszbHVBdGR5T3VZanJURmtTdTVYemRCbnZfTzRiNzdGOFR1Y2pXOUE0a2pUS3F3Z3RpTnNwSXJaVktpS29wZDRB?oc=5",
-          "seen": "2026-12-04T01:47:10.000Z"
         }
       ],
-      "scan_articles": 4,
+      "scan_articles": 6,
       "sensor_status": "fresh",
       "sensors": {
         "google_news": 19,
@@ -2829,8 +2864,8 @@
       "bot_moves": [],
       "news_quality": {
         "before": 10,
-        "accepted": 4,
-        "dropped": 6,
+        "accepted": 6,
+        "dropped": 4,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -2847,7 +2882,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -2862,13 +2897,13 @@
         "alliance"
       ],
       "vector": {
-        "diplomatic": 74,
-        "military": 77,
-        "territorial": 93,
-        "trade": 76,
-        "energy": 57,
-        "domestic": 57,
-        "information": 62
+        "diplomatic": 75,
+        "military": 79,
+        "territorial": 95,
+        "trade": 77,
+        "energy": 58,
+        "domestic": 58,
+        "information": 63
       },
       "restraints": {
         "economic_interdependence": 67,
@@ -2877,93 +2912,87 @@
         "deterrence": 72
       },
       "score": 67,
-      "trend": -1,
-      "gearwatch_pressure": 2.2,
+      "trend": 0,
+      "gearwatch_pressure": 4,
       "gearwatch_impacts": [
         {
           "id": "UNDERWATER_SECURITY",
           "label": "Mine / underwater security",
-          "score": 15,
-          "state": "DORMANT",
-          "delta": -15,
-          "pressure": 2.2
+          "score": 27,
+          "state": "WATCH",
+          "delta": 12,
+          "pressure": 4
         }
       ],
       "drivers": [
-        "territorial 93",
-        "military 77",
-        "diplomatic 74",
-        "GearWatch: Mine / underwater security 15",
+        "territorial 95",
+        "military 79",
+        "diplomatic 75",
+        "GearWatch: Mine / underwater security 27",
         "Comtrade: bilateral import dependence up to 28.4%",
         "Comtrade: HS27 energy-import dependence up to 11.8%"
       ],
-      "summary": "Latest relevant signal: Chinese Coast Guard fires water cannons at Philippine vessel in South China Sea - South China Morning Post",
+      "summary": "Latest relevant signal: Submarines for the Philippines, frigates for Thailand: Southeast Asia builds naval strength amid South China Sea tensions - Economy.ac",
       "news": [
         {
-          "title": "Chinese Coast Guard fires water cannons at Philippine vessel in South China Sea - South China Morning Post",
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHdXRHV1ZXVscUhqejEyQk9aM3duYlFIZlBzYkY4elJOTElCb2s3SmR3Tzl4SXh2ZHo0YlhOMnFFWGxXQ3BNZ2g1RWo2TDhXZTRROXMtVDlyblpOWC00R21fM3VWTTVGaHF3QTZRUUp0OEdsc3VhZklmaXdxVFM0bE03MGVKald1cU1rSjFXR3RfcTllQzJCWm9fY1pqTThydGJHZ05xSVBpZkctUDVZeW1PNDQ?oc=5",
-          "seen": "2026-12-07T07:48:39.000Z"
+          "title": "Submarines for the Philippines, frigates for Thailand: Southeast Asia builds naval strength amid South China Sea tensions - Economy.ac",
+          "source": "Economy.ac",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40TFFPbl9zQ1FlSnpQWEJ1cm9fLS1EX01uSzdNU1FIUktmbzhoeHo1SEhMQVhiaXhfWm9USFhld3hEVmk5eTV2ZXBwTTBPUWl2TzF5LW00bw?oc=5",
+          "seen": "2026-12-08T07:55:38.000Z"
         },
         {
-          "title": "China slams ‘baseless’ US, defends water cannon clash with Philippine coastguard - South China Morning Post",
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSUlCTGc0enhmb2tpX0wxWEM3WFJTZ2UyOHE4X2ZmdHdWODV3SlpBbjdoODNUc3l6Z1RUTjRwWHVQckMxeXFnbG5Pc3VISFJta1B4NTFKaXNuTHVYaE5DT1c0eklkaS1SR05OOW9UQjhOT3VLYWdMeHpHV0NuN19wY21fOGZ5QmlsRHhBS2cxc0NkN2ZmN20wOHBfeDlIX0hEeTdHX2E2OEhvcUNiYXdUVEROaGtNYWItN0ZzaGdDSHBLRkNTSkZJX1V3?oc=5",
-          "seen": "2026-12-07T06:41:46.000Z"
+          "title": "China issues stern warning to Philippines over South China Sea tensions - TRT World",
+          "source": "TRT World",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xUXJjSkppYXpad2swVlV4eVB2RkgtZzI4TGpTRzFmai1FcGdPUk1qQV9YdTF6VHF4VkVSVDZUdGpxc2tFbmZ4Ukg1YzJJZjdBTWxRR2R1bDA?oc=5",
+          "seen": "2026-12-08T01:41:47.000Z"
         },
         {
-          "title": "Manila shouldn't let China policy be hijacked - chinadailyhk",
-          "source": "chinadailyhk",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RN09QTXFhMi1UYXZQTmRNV29KUU5wajlCOWFNLUdEcmR1VW5BSWVhZkwtZVk5VURGUzNqcmVlSHh2S2JpOFhpTGJXcHVmcWZkMUx6S3YyRkg?oc=5",
-          "seen": "2026-12-07T05:10:25.000Z"
+          "title": "Black Sea drone strike and South China Sea standoff | Maritime Intelligence Update - Channel 16 Maritime Risk Intelligence",
+          "source": "Channel 16 Maritime Risk Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUFE3eG9YdFdNYlhPaTFsSkEzTTBsRUtMOFNwblNWekpkV0labWNsWmM5c2hYRVN2TlVWVlh6MHJra3NjLU5oaFRzaFR6RkJVVFhmWFhFVUo2QVY5RFQtd0Z6V1pPNG9iOGpKME5WZVowQUZRbjhZYnpkRnBwdUV3VmV6bm1kY05DUlQ0M0Fnbm1fMlhaZG9IbUVZZHpUNGU5SjZWYXhoN1FsRzl6MXcteEFMcjFKaS0wNVZYbzZFSTdObFF30gHEAUFVX3lxTFBQUTd4b1h0V01iWE9pMWxKQTNNMGxFS0w4U3BuU1Z6SmRXSVptY2xaYzlzaFhFU3ZOVVZWWHowcmtrc2MtTmhoVHNoVHpGQlVUWGZYWEVVSjZBVjlEVC13RnpXWk80b2I4akowTlZlWjBBRlFuOFliemRGcHB1RXdWZXpubWRjTkNSVDQzQWdubV8yWFpkb0htRVlkelQ0ZTlKNlZheGg3UWxHOXoxdy14QUxyMUppLTA1VlhvNkVJN05sUXc?oc=5",
+          "seen": "2026-12-07T23:58:01.000Z"
         },
         {
-          "title": "Philippines Claims Chinese Vessel Fired Water Cannons During Confrontation Off Luzon - The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "title": "Chinese Tensions With the Philippines and Japan Surge Over Territorial Disputes - The China-Global South Project",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVRnRWZtbkE4ZkhTbHFwZF91V013TVRVcldCR2tHTUQ2T2pESzY1eUc0MERDb3ZiRS1zZXlXNmNMXzRWM0xYUkxTRkNWcjdqYnYyZFJwcHplSTFWVEp1eVR1SXMxa3FpZ3h0V3AxZVcxZzBfaUxCU1FQOVFtZ3g2bWdNOFdxTzhEZzZZamlIWnV4MTN1OWRzNzZPMW00Z081cUVQUmpWbUxKOVdGRTJjRzI2Q2cyclhE?oc=5",
-          "seen": "2026-12-07T03:39:10.000Z"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVF96ZDlKZTVJMlR3T3ZjOTdOSlJ0emxEWU01MGY0Y2JBUUNxc01yM3B3TzN0Nk1nZ3l6X3loVDlDd1hiS2FzeDdTUm5NbFNpaHJ1S0Z1RmZoY19JanZyYUZpT2x5blhOaFA1MzVJd0dRTHhWbGlCMU5WT1VWMkFTdHdDYnlpUTV1cUpWZldVamwwYmsxalJn?oc=5",
+          "seen": "2026-12-07T18:30:59.000Z"
         },
         {
-          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - Temple Daily Telegram",
-          "source": "Temple Daily Telegram",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXpsQms5QUpvNEQwMnF0dE1IdEdKZ0VxWkZ5RURjUFBuM0M2aXcwekYySWozVkhxR3MtR3NLNW1sRDQzQkMzbFpvYnBpdXE2Q1FXTk5EcE9QLU1nUDJGcm14RlB6c3loSnZYVFBpMmFGYmRSRXlFSFJXd0RtaGZCS0RrZjhpekJGNlhXMHZpWkttdEMzQ2c?oc=5",
-          "seen": "2026-12-07T03:34:59.000Z"
+          "title": "Philippines-China tensions grow after water-cannon clash condemned by US - Washington Examiner",
+          "source": "Washington Examiner",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMk5sLThscWp3emZDOUlYYUw4N0FJbGx6eTR2M0hTSjRjVGFVZEsyV29lb2hDdy1fWGVUV2FkUTVUbi15VXFzX0QtLS1feFYzZHdfWUpjcF9ucHN6UDFmeU1FQUcwZ2czTUZidVd0OUFPeURzdTNkMk5adUNhSVhwSFoza3JVWEp0U21faUFkNFpKbDYyUkVsVDN5YS1od3RDZTFpQ3BLQU5haTRJT1JwUA?oc=5",
+          "seen": "2026-12-07T16:45:23.000Z"
         },
         {
-          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - The Daily Corinthian",
-          "source": "The Daily Corinthian",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbThkcXM2SHpZQnRraGcyMXdxQWZ1b1dWbXRNeWxYby1Ob19jaXhHQ0daaFZ3RDFmaUpmZkRUUzJzay1rcG44dVlUTXVVTlJrSWlmbW1sXzAyV3lrcjZvQjFUQ2daNjFIdVIwZFJjckNBZy1qakVuMTVtS0xWaTk4bDhwZFhFYy13U1BPOWYxeURoNDh2MG56dVBUdmE5c1h5cWlkZ0R3NFU5d2dzdG13RFhqV201cW9CaFEyX01LUzVyalRMRTZnMVVqbmtjMm4yckVHZm83TW50YjBJUGtHaFpZQnlLdUNGUHBWbnJOQUJLdUltRWR2U0gtYkhhRGlzTTdZYmYyblg?oc=5",
-          "seen": "2026-12-07T03:34:59.000Z"
+          "title": "Philippines China Sea Dispute - Washington Times",
+          "source": "Washington Times",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFI0Zl9BUnYydU0xM1BhUm50RGFfMm1tc3VrZDVTTnFvT0x4QW13WU5QSS1oekNxR290WnNyRk1oeldwa0NySG9LXzBHcUE2UDgwMkxLWW5TYkVaX25xalFTM2gyM2ZWRkVhNDhiTjlOMEpsVHYyWGRUX2pSaDBxcXhDdWpobUdER3R6TkJjbzdRdXVuM3c?oc=5",
+          "seen": "2026-12-07T13:37:41.000Z"
         },
         {
-          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship - AP News",
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTJIeURwamdSM3NkeklMYkc1N2xUdk4ybnBzc3A0eHFrMFJ6UnBYUWxJRkZrVHAzdGdnMTJ2SnZqOHRjOWhncVcybWlOb3VOeDRFNkNGaHZDTUQzeFV5cmgtejY1WXFTdTBfMUxidzVyUVFIWGxseVBfQTkwSGNGZF9SUUdmQmhEaEpKRHV5SC1RazBlVmNTb1N6S3Z2RHc1ZWF5Mg?oc=5",
-          "seen": "2026-12-07T03:34:00.000Z"
+          "title": "China urges Philippines to halt maritime provocations, malicious hype - Xinhua",
+          "source": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3T2JyM2xma2hrVldFOVFSZ0dtMll0TVJ6aVZHWTBWdDhEaGhGRWNMM3cxOEFvbXBpOGNYemJ3THB1VE1vMzlfWE01VS1ULVlPMnlueHdUd0xZby1KZ2lwVHlPTzFONENCdkJjcUNpYlNicGFNSDM1QjNiRnY?oc=5",
+          "seen": "2026-12-07T12:55:15.000Z"
         },
         {
-          "title": "Philippines China Sea Dispute - Goshen News",
-          "source": "Goshen News",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdXF5WWFxc1JOVm9fekg2RUJlU0xqeHljS3pTR2QxcmI5Ry11MDF5Tmlid1pYNUFTVTNLUGthN1VyMjhWRDJ0bmJiSC03ZjNzYVl2T2hGdTZDNWxER3BGaEIwdXJyUUFmWWpwblFSZjVBMTExdzR1dGNlZXI3UXpuUEQ4cG9yelJ4dktPbzVIV1NxMEFyMW11a3QwRWQ4eTMzQlhqUnRrOFJQZmE1am53OHRjSzRySFFMSFRHeFhYU2Q?oc=5",
-          "seen": "2026-12-07T02:50:55.000Z"
+          "title": "U.S., Philippines condemn China firing water cannon at Manila coast guard ship - NBC News",
+          "source": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTVBfVlZZTnFtT2NnNWQtdFdJeDZqWXg4YkNIZDYzVi0zMlg0Z212T1dWMUI3VEdKeGJoemtfOGNRSTZLWF9XX0ZhLWVYMkw2TU81UU00NUdVYVhKTVBUYjZkREFQTjd2U05YMnlSUlJOWnowWE4zRmtOakZzNjlFSlNCbGw0V3kyN3N6TGtMZW04RWt2WTFXM0hzUV9aYnVyaXVNZ3YyVnVvdDYzSmdlaGNWcjhxLUFU?oc=5",
+          "seen": "2026-12-07T12:30:34.000Z"
         },
         {
-          "title": "US, Philippines condemn China’s use of water cannon against Manila coast guard ship - The Straits Times",
-          "source": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYkhsajZFVkk1VEFvbFNyVzdzUm5PX1kzYlE4ZnRzV1RfNWwwZVJ1Vl9EU05PTFp0aWE0UmZoSnJpamFEUDdPcGFVMzF6YWozNjNvSjJOa193YWJLTWdVYWRnRVJUWHpCZnoyTl9oZkdaM1hfWGpoNEFWV1VFNGpKWE1BZ0NyY1N3ZVBnV0xLTHNab0diVXRJalBsWUpVcjlBQ1JFVXNidlVCNFJiVWFWZVV2OXdpdw?oc=5",
-          "seen": "2026-12-07T02:15:00.000Z"
-        },
-        {
-          "title": "Exclusive: Philippines conducts illegal law-enforcement within China's jurisdictional zone; expert warns unilateral move could invite reciprocal measures - Global Times",
-          "source": "Global Times",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YUGN0VF9WRGhxQWM0NGRLaHRRY00yZERpZElBdEVESmE1c181cERkbDlzY0p2SHpXUzhqYldkZmJ1bE13YkdfeXJ5eVBFNXZFekx1Rm9vWDczT2QyQVRURXh3?oc=5",
-          "seen": "2026-12-07T01:56:00.000Z"
+          "title": "China Coast Guard Fires Water Cannon Twice At Philippine Ship Challenging Chinese Research Vessel - Marine Insight",
+          "source": "Marine Insight",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEhHc1JxRUhkbi1sckJubmtJN1lPMEw5Y0hfZmlYZTJ0WkFzY1M4UlItU1VxN2VHLUtkM3RERHE2dWV1Vy0zNndTRG1yUzR6RkZmdVZyYnJQX0lydHFJY3czMFNYM2xIb3BVbVNZd0JMNUJVQVhidl9tSlZZYWdkUklMb1RkSlBK?oc=5",
+          "seen": "2026-12-07T11:46:40.000Z"
         }
       ],
-      "scan_articles": 10,
-      "sensor_status": "fallback-memory",
+      "scan_articles": 9,
+      "sensor_status": "fresh",
       "sensors": {
-        "google_news": 0,
+        "google_news": 50,
         "gdelt": 0
       },
       "bot_moves": [
@@ -2971,8 +3000,8 @@
       ],
       "news_quality": {
         "before": 10,
-        "accepted": 10,
-        "dropped": 0,
+        "accepted": 9,
+        "dropped": 1,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -2989,7 +3018,7 @@
         "period": "2025",
         "coverage": 1,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -3024,52 +3053,52 @@
       "gearwatch_pressure": 30,
       "gearwatch_impacts": [
         {
-          "id": "DIESEL_REFINING_CRISIS",
-          "label": "Diesel / refining crisis",
-          "score": 30,
-          "state": "WATCH",
-          "delta": -1,
-          "pressure": 5.5
-        },
-        {
           "id": "NUCLEAR_FUEL_SOVEREIGNTY",
           "label": "Nuclear fuel sovereignty",
-          "score": 50,
+          "score": 74,
           "state": "ARMING",
-          "delta": 5,
-          "pressure": 5.4
+          "delta": 24,
+          "pressure": 8
         },
         {
           "id": "CHEAP_DRONE_SCALING",
           "label": "Cheap-drone scaling",
           "score": 36,
           "state": "WATCH",
-          "delta": 10,
+          "delta": 0,
           "pressure": 4.3
         },
         {
-          "id": "ROCKET_MOTOR_SHORTAGE",
-          "label": "Rocket motor bottleneck",
-          "score": 29,
-          "state": "WATCH",
-          "delta": 1,
-          "pressure": 3.7
+          "id": "ARSENAL_DEPLETION",
+          "label": "Arsenal depletion / replenishment",
+          "score": 24,
+          "state": "DORMANT",
+          "delta": 5,
+          "pressure": 4.3
         },
         {
-          "id": "ENERGETICS_SHORTAGE",
-          "label": "Energetics / explosives shortage",
-          "score": 29,
+          "id": "DIESEL_REFINING_CRISIS",
+          "label": "Diesel / refining crisis",
+          "score": 23,
+          "state": "DORMANT",
+          "delta": -7,
+          "pressure": 4.2
+        },
+        {
+          "id": "UNDERWATER_SECURITY",
+          "label": "Mine / underwater security",
+          "score": 27,
           "state": "WATCH",
-          "delta": 6,
-          "pressure": 3.5
+          "delta": 12,
+          "pressure": 4
         }
       ],
       "drivers": [
         "diplomatic 99",
         "military 99",
         "territorial 99",
-        "GearWatch: Diesel / refining crisis 30",
-        "GearWatch: Nuclear fuel sovereignty 50"
+        "GearWatch: Nuclear fuel sovereignty 74",
+        "GearWatch: Cheap-drone scaling 36"
       ],
       "summary": "Latest relevant signal: Ukraine launches hundreds of drones in deadly attack targeting Russia, Moscow says - ABC News - Breaking News, Latest News and Videos",
       "news": [
@@ -3102,15 +3131,9 @@
           "source": "Limapagi",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GRHU2OVlMTC1xUTNJVWJ6b1NUNVI3VlkydUxDZVB1aTV1UW5Hc01PblFUYXY1VnR0SGE1VEdoTjk3dFhuamozYmd5UWlnNkZFV0hSVEp1bno5ek1UUGV3ZzlMU3JRS1Y4c1FPWndQdldFelNS?oc=5",
           "seen": "2026-12-03T21:02:00.000Z"
-        },
-        {
-          "title": "German embassy damaged as Russia pounds Ukraine, killing at least 21 - The Straits Times",
-          "source": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdDRxR21vNTVPSHB4cGJwWUthTzA5RWpTeHJLTWlFSm52alk2Y2c1QkpCQnJmTDlSeFJoU2xZM3pneE1JNEkzY09vQllRVFRPN2tMcVJ3Uk1UMDJGbE5kY0MzbXdIbUFkUTUxcHhUZS1kR2p4czhjcUlyQ3Q1WjFIclJKM08yYU1VU2RaS0s0UXJBUG1ESWFXZlRlQU9kcEUzMXZlcGlGaw?oc=5",
-          "seen": "2026-12-02T18:13:00.000Z"
         }
       ],
-      "scan_articles": 6,
+      "scan_articles": 5,
       "sensor_status": "fresh",
       "sensors": {
         "google_news": 15,
@@ -3122,8 +3145,8 @@
       ],
       "news_quality": {
         "before": 10,
-        "accepted": 6,
-        "dropped": 4,
+        "accepted": 5,
+        "dropped": 5,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -3140,7 +3163,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -3160,8 +3183,8 @@
         "territorial": 67,
         "trade": 67,
         "energy": 37,
-        "domestic": 64,
-        "information": 76
+        "domestic": 63,
+        "information": 75
       },
       "restraints": {
         "economic_interdependence": 14,
@@ -3171,47 +3194,47 @@
       },
       "score": 74,
       "trend": 0,
-      "gearwatch_pressure": 15.2,
+      "gearwatch_pressure": 17.6,
       "gearwatch_impacts": [
+        {
+          "id": "LNG_REROUTING",
+          "label": "LNG rerouting",
+          "score": 28,
+          "state": "WATCH",
+          "delta": 17,
+          "pressure": 5.7
+        },
         {
           "id": "JAPAN_CARRY_UNWIND",
           "label": "Japan carry unwind",
-          "score": 56,
-          "state": "ARMING",
-          "delta": 14,
-          "pressure": 5.9
-        },
-        {
-          "id": "ROCKET_MOTOR_SHORTAGE",
-          "label": "Rocket motor bottleneck",
-          "score": 29,
+          "score": 43,
           "state": "WATCH",
-          "delta": 1,
-          "pressure": 3.7
+          "delta": -13,
+          "pressure": 4.5
         },
         {
           "id": "ARSENAL_DEPLETION",
           "label": "Arsenal depletion / replenishment",
-          "score": 19,
+          "score": 24,
           "state": "DORMANT",
-          "delta": 3,
-          "pressure": 3.4
+          "delta": 5,
+          "pressure": 4.3
         },
         {
-          "id": "LNG_REROUTING",
-          "label": "LNG rerouting",
-          "score": 11,
+          "id": "ROCKET_MOTOR_SHORTAGE",
+          "label": "Rocket motor bottleneck",
+          "score": 24,
           "state": "DORMANT",
-          "delta": -9,
-          "pressure": 2.2
+          "delta": -5,
+          "pressure": 3
         }
       ],
       "drivers": [
         "military 99",
         "diplomatic 89",
-        "information 76",
-        "GearWatch: Japan carry unwind 56",
-        "GearWatch: Rocket motor bottleneck 29"
+        "information 75",
+        "GearWatch: LNG rerouting 28",
+        "GearWatch: Japan carry unwind 43"
       ],
       "summary": "Latest relevant signal: North Korea’s Nuclear-Powered Submarine in Final Construction Stages: Seoul - The Defense Post",
       "news": [
@@ -3220,18 +3243,12 @@
           "source": "The Defense Post",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNm5ScG8tMlAxbVBLVGljVFRNWHkxdTdSZE8tZHZETUpmVjg4Sk9lS1lvLVNpa2VZVk8tbVYya2tVc3BvYUNiNGhZbE8zT0xTNGxDWERzeUJMLUM0aUNsbm8wVXZtcGRPZU83WkljZ01UTlEwRDF5UjV6SER3OEZ5MDVn0gGHAUFVX3lxTE94Z0tjZWo1VWdEMjFReV9mSkwxYWlSOEpjVWdCWld6Y3hoeDNQZHlMUERBS3pmanlBajIxUThvSlZMUlhkdHo4NFNjWXVvdjNqbDAwYkp2Y2R6bEU2OWJfREVDeE9KUkREbWxQb2JyV2c0OU8xQmYzM09pQ0ROTFljaFM3LTRNTQ?oc=5",
           "seen": "2026-12-05T18:10:28.000Z"
-        },
-        {
-          "title": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says - The Japan Times",
-          "source": "The Japan Times",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeDJMMEljUnJrZ0gzb05wVlNBWU5Sa3dhZ1h0S1BscFdZMEk5aXVfTWlBbzlJRGEtNUxldjFaWE9KTFJOVzQ5N1Q1RVhJc0NlOHFLMHV4bk1LcnZ6SVVMUmxMVHFIZVdjUTA5bk8yVjhyZWFpVDl6Y19BQ25aZXMxNW1ycnotZU01UkVkZUtIMXgtQQ?oc=5",
-          "seen": "2026-12-04T07:13:00.000Z"
         }
       ],
-      "scan_articles": 2,
+      "scan_articles": 1,
       "sensor_status": "fresh",
       "sensors": {
-        "google_news": 32,
+        "google_news": 37,
         "gdelt": 0
       },
       "bot_moves": [
@@ -3240,8 +3257,8 @@
       ],
       "news_quality": {
         "before": 10,
-        "accepted": 2,
-        "dropped": 8,
+        "accepted": 1,
+        "dropped": 9,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -3258,7 +3275,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -3273,13 +3290,13 @@
         "border"
       ],
       "vector": {
-        "diplomatic": 70,
-        "military": 73,
-        "territorial": 89,
-        "trade": 55,
-        "energy": 26,
+        "diplomatic": 71,
+        "military": 74,
+        "territorial": 90,
+        "trade": 58,
+        "energy": 27,
         "domestic": 63,
-        "information": 65
+        "information": 66
       },
       "restraints": {
         "economic_interdependence": 26,
@@ -3288,51 +3305,51 @@
         "deterrence": 94
       },
       "score": 62,
-      "trend": -1,
+      "trend": 0,
       "gearwatch_pressure": 0,
       "gearwatch_impacts": [],
       "drivers": [
-        "territorial 89",
-        "military 73",
-        "diplomatic 70"
+        "territorial 90",
+        "military 74",
+        "diplomatic 71"
       ],
-      "summary": "Latest relevant signal: Pakistan, US to Resume Bilateral Political Dialogue After Nearly a Decade - Kashmir Observer",
+      "summary": "Latest relevant signal: Netflix battlefront: How the India-Pakistan rivalry turned streamnig into a cultural warzone - India's News.Net",
       "news": [
         {
-          "title": "Pakistan, US to Resume Bilateral Political Dialogue After Nearly a Decade - Kashmir Observer",
-          "source": "Kashmir Observer",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSDZadkd6cld2aTFrdlU4UkhINmZvWDV5LWhXVTNPQXlSZHVwUGFaTEtVVEVFNEtUS3UtWW91OHhjenVxdnZxbHdiYzNVZEY0dTM4Nm0yXy1odmdGcFQzSEU5SEtpZ29nZkxQQzE0azliU25GWnFuUllOdUNMaXM0Q3VpaG5Gclh3dmlLaUpyZWpXYmxDN1pmVE5fR09wVU5RUHNBM0lTSXVHSEh4ajRtOUJn?oc=5",
-          "seen": "2026-12-07T05:45:20.000Z"
+          "title": "Netflix battlefront: How the India-Pakistan rivalry turned streamnig into a cultural warzone - India's News.Net",
+          "source": "India's News.Net",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVnMwdnB4Vnk1WklJZzRXUjc1Y1d0OW5Ha3k2UE9pTDNKVHRQT0RZV2t1T3JaajNRcTZEY3NVSWhmd1dCX09pVmk1NjQyRUs4ejl5dDVocEhVbEt2LUFTUkNxRHh2ZFVSclJ6ZUdwTVVPOWZ3MmM2a3R6Uk5KeWZ1ODhFZXYza1BXRXJqcEJfZUNzbzFfRWZ1enFycVBHTi04czRkWWZsSm5zWWlpemt0b0hJSlQ1cHVrSlhremtnNGxnQmlrU1pJZV81djBYQQ?oc=5",
+          "seen": "2026-12-08T05:24:50.000Z"
         },
         {
-          "title": "Ex-Indian Army Chief Hints at India’s Role in Balochistan Unrest - Times of Islamabad",
-          "source": "Times of Islamabad",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGdLQjVoYjZLd0lMeGlIQ29VaG5FTEZPV2JUeFR5U0p0dFRWLTNwOFd4TTk0YnlpbjVRdDlxcnltVXl3anFFZnRQQzRDekE0NzEyX18yem9NZV91dnZEYVJIUWtzYU9FVmFlbmU5OFhZWTNlbXZCbDcza0l5QllOOEhsOVJxSU1MOUJHaFBVRUluUVBaMU5fTlNHajE5aXBlMTNOejdCYw?oc=5",
-          "seen": "2026-12-07T00:05:52.000Z"
+          "title": "Pakistan building mosque-like structures in PoK to shelter terrorists for India infiltration: Report - Firstpost",
+          "source": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObEFFTHowUGs4dktmNEp6dEROSDRQSlh2anM4MThjdDZnOG5oTHcxM2s1V19ncUpTeDFPaFBWaDVybW5BRlBIbk5HZ0wzYk1RWktuS2J1cjNLT1dIb2Z3NVhyWFRudGlKT3hieGxjblNzeV8tcEpKUFhnYUtvdHBzUTJPVU9LVUMxajMwaUFFempUTU44QTlxOWZ2SFRPaGk4ZE94LXhKekszX3B3QzkzOUFmSWd3bjdjNm8xcmxPUlY4V1VrWHdtU2tfNkwwZmNwWjBWeDhJUTJuY1Z3RUHSAeMBQVVfeXFMUDliNWU2VkZvbjNoOExqSG9zRUNva1NKeV9WMzUzMUxnaS1fWlk3T3ZQWDJfYzZIcE14RjZEc3ZLd20yNmxHLWk1TldDS3dsUWpxazY4MnB6alVPRWZaZ3NWQ3o0YlVld3lzSlRZVnBITkxXcTcwOVA1TmxnaktCQmE2emdCWUczcTdTbmFBN2M3T2JFTTJ5Y21HLXBZZ0hTQklCcEozVjZHaEFhazZ5SC1qb2E4YWQ5UTZNN1FiZEFKdkxnVlpubEV4bE9oc2tXVFU3XzNMTWtmdXBpOW5Jb2RfZ0U?oc=5",
+          "seen": "2026-12-07T18:39:50.000Z"
         },
         {
-          "title": "Retired Indian Officer Confirms Foreign Nexus Targeting Pakistan Region - Times of Islamabad",
-          "source": "Times of Islamabad",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQalV1WlBZTlVTdnZVeml0bDJFaHJXam5EZ3JsWUtFQWFCdGdXLU51RGZrWi1ublJONS1MTjFxLXROVWhoMzNyQUZsSkFrNXM3LXFCX2xSeDhSZWF6aVB2R1ZCUHNtRVJUUlhOWld5QU9pMWJJeEVCUXd5RUdHV0xwcm1WcUtrVFNXeHNmSWdSNEhEWG83RFhCY0JyQVVVdU8zLXVxcHFvS0NWcHE4eVAwU0N3?oc=5",
-          "seen": "2026-12-06T23:46:02.000Z"
+          "title": "India rejects Pakistan’s remarks on minorities, flags alleged persecution of religious communities - Kashmir Convener",
+          "source": "Kashmir Convener",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQVZHNi10ZU1jVDk4X3BfU3B2dE9mc2FXM1FlcW1CbHN0c3hPZnpybmdNN1QxeFliODhkS1g0MklxeGFLS0pOU3E1aURROXo1dG9LVUkzZGJkQUd1ekJNSUlzNlplb1RtYjQyUnpObjByNC14cVU0cEo1V3lieVdsd19pZ2FveEhDcmJnci1ZbTR1WGRfNG12TlRqQ01sb0RTNEZZX1ZMT1gtVF90bzNya1NwR2NLaUFNRncxekJral9oU0U?oc=5",
+          "seen": "2026-12-07T14:59:00.000Z"
         },
         {
-          "title": "Indian Army Officer Admits Openly to Funding Terrorism in Pakistan - Times of Islamabad",
-          "source": "Times of Islamabad",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEhpV19vcjY2V2d6YlQxUUVIWl9zeFU4UWxsdXhDS0piSVBoT3JCdEVRaVdFWUY5alZsQm5xSWVxWlQ5c1NtQzc4NkVDWm1namFhdUhVSVlLOUxHNEo0Y1FEcU1GWUtoVVByWFNUSjhhZVZacjg5WGM0TzJfOEd6VWhWNUVKdG92SVhpb2s3Nlllb3N5andac3dvV0VxTkN6N3dBbmVhbVVibmM?oc=5",
-          "seen": "2026-12-06T23:44:50.000Z"
+          "title": "308 Kashmiris Among 323 Recruits Complete 2 Years Of Rigorous Training To Join Indian Army's Light Infantry Regiment - ETV Bharat",
+          "source": "ETV Bharat",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNl8xVFVjSXpYek9CbHFod1hGTHo4V0lhcFI5NFF1ZDJ4SjFmVzF6ZDBEVFFHekRRSHh4QlNPSUVBTjFoQjNKU0ZjV3h3TDJTVEp0cUQ5S1NkMkFpN195dkFxQmxqQWtxVndEY0hELV9JWW8tNzRZMTU4NzlrVGpwTUN1bG9hRER1VTVXeTJwc2NENVlCcVU0UHRDVzAzLUN1MWN0R0hnSDFrTGZKRGt1aFRkNnVlR1lib2tCbGhJUGNRTHVaRDRxeDA0RnFSbVk1ZzI3SFhZaS1DeERtY0hCZ2dJTWQzcmprTXBMbE91VkpyeENfMDh30gH8AUFVX3lxTE93NnNiUDlGYTczd1RLb1JvVEFORTdIUUt5TzZwa016ZF9adWlnQjBreXdXczNHOTVXRVpEQ25XNGEzeHBIQW9EdEZpTGhPRkhMbzBPRUwwRzJSall1X09PSVF6N2xtVDdaWnZtUWlzaU5fMjd3RktaT3l5WXB2YkFmZld4R0k0U2taSi1NMU1raUx0NnBOVTlZUVdmVG9XOVhxNEZETjRKclVyUlFsbGlOOUU0SS1MWF9XR0dPTWVBYjJzeUVuY29HaVczQzYyYkF1T0ZGbUdRNFNrdXd5eF96VE9VQllIY0QyZXFfaFUwVEVNUVRCd3JmRVc3bw?oc=5",
+          "seen": "2026-12-07T14:05:08.000Z"
         },
         {
-          "title": "Armed Attack on Gold Mining Project in Balochistan Leaves Several Dead - Only Kashmir",
-          "source": "Only Kashmir",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkhmQnREMVdMRzcyUFlWYVBVWE1EQlk2a3Iyei1TaUVRZWZnR1Nra3RYUGVIMk1DRl9FY3plQnktT0N1cl9CYi1FUjdRYS1QbjVwZ1hvcUtyb1pxV19zSnVnUXRXeDhrc0pSVGdTM0RZOG9vRHdBNVBGVjAtRjdlakpYLTE0YjA4VzA0NjdydHh0SktzbWxpZ0FwQnI2cDFONWc?oc=5",
-          "seen": "2026-12-05T22:09:19.000Z"
+          "title": "Pakistan using mosque-like structures in PoK to shelter terrorists targeting India: Report - The Times of India",
+          "source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObXhpeGlabE04WFdIXy1aclRGRHRPbS1pSXM5Z092VDVIN1VDQUpEeGFTemxZYkswc3BtaFhmeDJtTFU4eGpNaW1neDBZZFczLWI1aXpPQ1RlVUVCVVYyeWRhZXBvRERXWkpUeTRjN0RqTE5Kb2otcVV6c3QxeUFyUnZXdTRQSElXNjBIOGxZUnVuczVNRUdiOXBsSC1IYU1uU3JGVDc1RXF4YU5ybkZsTk0tQ2JuRHpGd3oyU1F3bGhCY3ZkY2FVUEYxSUh4cHQxRTkwVTI1YVR2SlpqNVRJOFZKU195cHF0emdmUkZ5WjBIWG5fX3pWM2V30gH_AUFVX3lxTE1kckxUNE5FS2pBOFhUWGxuWlJvZTA4WHZsdVRTR1NSZWlDT0xnd2pSYWlqcVc4NFZOZTdyWDN3b1VIWk1ORGdRSUgyNUtUa2llMlpra1dtNUVqcXRuRS14YWhKSUlMNmVQa3o2ZmJpaEdoeUx3VnpCWGEydUxtZ2tWbWdPaEJNMmlsTUxqUUlzMlBDQVBzeHVtU2xZTXJLM1NGN3FZZmNGNmdhUzR5X1kzY213RzZxNUE3amtoMWx2aERSbk5mV2h0ZHFZRHhNcXdwT2xyYldhMHNQVl9pYVBVaVUxN2Z5S1A2YWhrU1E4eVZac21Ybk41SkU1TmtlUQ?oc=5",
+          "seen": "2026-12-07T11:25:00.000Z"
         }
       ],
       "scan_articles": 5,
-      "sensor_status": "fallback-memory",
+      "sensor_status": "fresh",
       "sensors": {
-        "google_news": 0,
+        "google_news": 38,
         "gdelt": 0
       },
       "bot_moves": [
@@ -3340,9 +3357,9 @@
         "Pakistan: DIVERSIFY_TRADE — Reduce bilateral exposure before coercion becomes costly."
       ],
       "news_quality": {
-        "before": 5,
+        "before": 10,
         "accepted": 5,
-        "dropped": 0,
+        "dropped": 5,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -3359,7 +3376,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -3375,9 +3392,9 @@
       ],
       "vector": {
         "diplomatic": 61,
-        "military": 65,
+        "military": 66,
         "territorial": 80,
-        "trade": 63,
+        "trade": 64,
         "energy": 28,
         "domestic": 47,
         "information": 50
@@ -3390,22 +3407,22 @@
       },
       "score": 56,
       "trend": 0,
-      "gearwatch_pressure": 5.3,
+      "gearwatch_pressure": 7.5,
       "gearwatch_impacts": [
         {
           "id": "RARE_EARTH_MAGNET_SHORTAGE",
           "label": "Rare-earth magnets",
-          "score": 35,
-          "state": "WATCH",
-          "delta": 2,
-          "pressure": 5.3
+          "score": 50,
+          "state": "ARMING",
+          "delta": 15,
+          "pressure": 7.5
         }
       ],
       "drivers": [
         "territorial 80",
-        "military 65",
-        "trade 63",
-        "GearWatch: Rare-earth magnets 35"
+        "military 66",
+        "trade 64",
+        "GearWatch: Rare-earth magnets 50"
       ],
       "summary": "Latest relevant signal: 25 meetings in 21 years: What is going on behind the scenes to resolve India-China border dispute? - Speaks Media",
       "news": [
@@ -3443,7 +3460,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -3463,7 +3480,7 @@
         "territorial": 66,
         "trade": 50,
         "energy": 49,
-        "domestic": 76,
+        "domestic": 77,
         "information": 67
       },
       "restraints": {
@@ -3474,22 +3491,22 @@
       },
       "score": 53,
       "trend": 0,
-      "gearwatch_pressure": 4.7,
+      "gearwatch_pressure": 6.3,
       "gearwatch_impacts": [
         {
           "id": "GLOBAL_REFINANCING_STRESS",
           "label": "Global refinancing stress",
-          "score": 37,
-          "state": "WATCH",
-          "delta": 11,
-          "pressure": 4.7
+          "score": 50,
+          "state": "ARMING",
+          "delta": 13,
+          "pressure": 6.3
         }
       ],
       "drivers": [
-        "domestic 76",
+        "domestic 77",
         "information 67",
         "territorial 66",
-        "GearWatch: Global refinancing stress 37",
+        "GearWatch: Global refinancing stress 50",
         "Comtrade: bilateral import dependence up to 10.6%",
         "Comtrade: HS27 energy-import dependence up to 14.1%"
       ],
@@ -3538,7 +3555,7 @@
         "period": "2025",
         "coverage": 1,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -3554,13 +3571,13 @@
         "energy"
       ],
       "vector": {
-        "diplomatic": 54,
-        "military": 55,
-        "territorial": 73,
-        "trade": 31,
-        "energy": 55,
-        "domestic": 44,
-        "information": 46
+        "diplomatic": 56,
+        "military": 56,
+        "territorial": 75,
+        "trade": 33,
+        "energy": 57,
+        "domestic": 45,
+        "information": 47
       },
       "restraints": {
         "economic_interdependence": 48,
@@ -3569,46 +3586,58 @@
         "deterrence": 73
       },
       "score": 49,
-      "trend": -1,
-      "gearwatch_pressure": 2.8,
+      "trend": 0,
+      "gearwatch_pressure": 2,
       "gearwatch_impacts": [
         {
           "id": "EUROPE_STRATEGIC_AUTONOMY",
           "label": "European strategic autonomy",
-          "score": 23,
+          "score": 16,
           "state": "DORMANT",
-          "delta": -3,
-          "pressure": 2.8
+          "delta": -7,
+          "pressure": 2
         }
       ],
       "drivers": [
-        "territorial 73",
-        "military 55",
-        "diplomatic 54",
-        "GearWatch: European strategic autonomy 23",
+        "territorial 75",
+        "diplomatic 56",
+        "military 56",
+        "GearWatch: European strategic autonomy 16",
         "Comtrade: bilateral import dependence up to 4.2%",
         "Comtrade: HS27 energy-import dependence up to 3.4%"
       ],
-      "summary": "Latest relevant signal: Greek Coast Guard on Alert for Turkish Challenge in Aegean - tovima.com",
+      "summary": "Latest relevant signal: Greece, Turkey to Resume Political Dialogue in Ankara - Wisevoter",
       "news": [
         {
-          "title": "Greek Coast Guard on Alert for Turkish Challenge in Aegean - tovima.com",
+          "title": "Greece, Turkey to Resume Political Dialogue in Ankara - Wisevoter",
+          "source": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdldFMzFzQzVXS0FScGdCOGVkcktXRFphZ2NMQVgyQjZjaEFtNHBOMy11SENfcDZaSTVmVGNrVXBNNnVCQkJ1YmNtMFc3Vk14emE3UnVNMk9xZ1VSU3p4QXBnWllEbDZKT3kxUV9BaWJSWXBhTl8zbnlzZmxXQzdTcnV5X1A?oc=5",
+          "seen": "2026-12-07T08:52:02.000Z"
+        },
+        {
+          "title": "Greek-American Groups Urge Congress to Block F-35 Sale to Turkey - tovima.com",
           "source": "tovima.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHlhZmpUZTdpcFlPOXN6bVhnWS1LWGdnQktnWUdjRUZPNzFPVU9OakFhVTNtX3RQWHl6RWVYZkJ4WlVWR2h0LUJnV0dvTVBxTDV1YmtlNHlEWE9nZVIxSVk2VEFja2NxVWtoYklidG82ejZWZExKNVI0dTZLMzFyZ1ktclhWQTk3TERFMUhaTV9CbW9FSXfSAZsBQVVfeXFMTlg3SVZMVXZHR1dZTGlxRy12OU4yOWkzdkVRa29VZUpjMkd5U0kxWUdVZGJvZ1pORjBiNTNCb2lOUklsV21zc2ptYUsyalViVTRicDBGaWM2Um9EM0c3Y3hQYk9hMXlCV0hWNERKamxpLVlXb0JteGEzckk5dnFEY0FRaVoyQWozU1M5SXlhQnl0ZzNfYmV6ckdsR2c?oc=5",
-          "seen": "2026-12-03T15:17:39.000Z"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbEtDbEJ3VkZaQUhWcm1KNXJ3TGs4dHhjZXFCaGdWREZiVHgtalBvVm45S2ZrRjB1RUZqa0hyOWdsbXFqb3JKOFhoaEs0YU5pbWc5UGNDMGYwTURRXy04Nm1mTDZqbHY1c0Y4R2Q1cV92dG04aW9HSmEwbVFkS3ZBbFA0OGU3ZUE5Q3owdHB4M1NVb2haaERNR0x3?oc=5",
+          "seen": "2026-12-06T10:03:57.000Z"
+        },
+        {
+          "title": "Turkey Delays ‘Blue Homeland’ Bill Again Amid F-35 Talks With US - Greek City Times",
+          "source": "Greek City Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUhKWFVFbTJwWURWRGJKcW5tdWFXeExGRFN2UURaMXNzZUJXOUxUZVk0cWVOV2NFS0VKZ21uTWt6eUhIaHdGREVNYWJPZlloUzZkNFNONXAxM0QyV29RVGQzdGtDNTQweXYyWkt1WlhWZWdhRVM2QndqVURZNy02aQ?oc=5",
+          "seen": "2026-12-03T18:32:45.000Z"
         }
       ],
-      "scan_articles": 1,
-      "sensor_status": "fallback-memory",
+      "scan_articles": 3,
+      "sensor_status": "fresh",
       "sensors": {
-        "google_news": 0,
+        "google_news": 5,
         "gdelt": 0
       },
       "bot_moves": [],
       "news_quality": {
-        "before": 1,
-        "accepted": 1,
-        "dropped": 0,
+        "before": 5,
+        "accepted": 3,
+        "dropped": 2,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -3625,7 +3654,7 @@
         "period": "2025",
         "coverage": 1,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -3640,9 +3669,9 @@
         "corridor"
       ],
       "vector": {
-        "diplomatic": 69,
+        "diplomatic": 68,
         "military": 65,
-        "territorial": 79,
+        "territorial": 80,
         "trade": 42,
         "energy": 38,
         "domestic": 52,
@@ -3659,23 +3688,23 @@
       "gearwatch_pressure": 0,
       "gearwatch_impacts": [],
       "drivers": [
-        "territorial 79",
-        "diplomatic 69",
+        "territorial 80",
+        "diplomatic 68",
         "military 65"
       ],
-      "summary": "Latest relevant signal: Trump in the Caucasus. Why Tehran fears the Americans are drawing ever closer. Agreements with the Armenians and Azerbaijanis - Il Foglio",
+      "summary": "Latest relevant signal: Azerbaijan Aims to Extend Horadiz–Aghband Railway to Armenian Border in 2027 - AZE.US - Howl.Link",
       "news": [
         {
-          "title": "Trump in the Caucasus. Why Tehran fears the Americans are drawing ever closer. Agreements with the Armenians and Azerbaijanis - Il Foglio",
-          "source": "Il Foglio",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdUtqU1JuNTJJNzEtU2hxOGF0MkdzTm1TVHJlMlRFbmJBeVN0cW5XUkV6VUg3eU84R1ZVdVJwQk14TGRWc3NEakl1Z0ZXWk00cDFsQVlPT2pFQTE5UUpucy1ETzBRWTNYcXIwUmxNNlI5MXYzemxkVDFuY3h1N0ZnZWllWHVTb09rdUNpSTk4TEM5aDZHd2RET2xWVnNpbjlHcEZsMEFlYw?oc=5",
-          "seen": "2026-12-04T05:00:00.000Z"
+          "title": "Azerbaijan Aims to Extend Horadiz–Aghband Railway to Armenian Border in 2027 - AZE.US - Howl.Link",
+          "source": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhWVFZa08xMmtzUElENXkzeGhDckZHTnJqaGd5c3pfTHRmRERmeC1HTUxsZkk1aTh3V3dz?oc=5",
+          "seen": "2026-12-07T10:24:39.000Z"
         }
       ],
       "scan_articles": 1,
       "sensor_status": "fresh",
       "sensors": {
-        "google_news": 34,
+        "google_news": 35,
         "gdelt": 0
       },
       "bot_moves": [
@@ -3702,7 +3731,7 @@
         "period": "2025",
         "coverage": 1,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -3717,13 +3746,13 @@
         "border"
       ],
       "vector": {
-        "diplomatic": 80,
-        "military": 89,
-        "territorial": 72,
-        "trade": 47,
-        "energy": 23,
-        "domestic": 59,
-        "information": 63
+        "diplomatic": 79,
+        "military": 88,
+        "territorial": 71,
+        "trade": 46,
+        "energy": 22,
+        "domestic": 58,
+        "information": 62
       },
       "restraints": {
         "economic_interdependence": 39,
@@ -3732,13 +3761,13 @@
         "deterrence": 47
       },
       "score": 63,
-      "trend": -1,
+      "trend": 0,
       "gearwatch_pressure": 0,
       "gearwatch_impacts": [],
       "drivers": [
-        "military 89",
-        "diplomatic 80",
-        "territorial 72"
+        "military 88",
+        "diplomatic 79",
+        "territorial 71"
       ],
       "summary": "Latest relevant signal: M23 conflict explained: 8.2mn displaced as war spreads - DNE Africa",
       "news": [
@@ -3752,7 +3781,7 @@
       "scan_articles": 1,
       "sensor_status": "fresh",
       "sensors": {
-        "google_news": 5,
+        "google_news": 4,
         "gdelt": 0
       },
       "bot_moves": [
@@ -3760,9 +3789,9 @@
         "Rwanda: DIVERSIFY_TRADE — Reduce bilateral exposure before coercion becomes costly."
       ],
       "news_quality": {
-        "before": 5,
+        "before": 4,
         "accepted": 1,
-        "dropped": 4,
+        "dropped": 3,
         "gate": "actors-or-specific-topic"
       },
       "political_calendar_pressure": 0,
@@ -3779,7 +3808,7 @@
         "period": "2025",
         "coverage": 1,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -3799,7 +3828,7 @@
         "territorial": 99,
         "trade": 44,
         "energy": 81,
-        "domestic": 58,
+        "domestic": 59,
         "information": 58
       },
       "restraints": {
@@ -3810,31 +3839,31 @@
       },
       "score": 63,
       "trend": 0,
-      "gearwatch_pressure": 8.1,
+      "gearwatch_pressure": 9.6,
       "gearwatch_impacts": [
         {
           "id": "GLOBAL_REFINANCING_STRESS",
           "label": "Global refinancing stress",
-          "score": 37,
-          "state": "WATCH",
-          "delta": 11,
-          "pressure": 4.7
+          "score": 50,
+          "state": "ARMING",
+          "delta": 13,
+          "pressure": 6.3
         },
         {
           "id": "OIL_SERVICE_CAPEX_SECOND_WAVE",
           "label": "Oil-service CAPEX second wave",
-          "score": 30,
+          "score": 29,
           "state": "WATCH",
-          "delta": 0,
-          "pressure": 3.4
+          "delta": -1,
+          "pressure": 3.3
         }
       ],
       "drivers": [
         "territorial 99",
         "energy 81",
         "diplomatic 64",
-        "GearWatch: Global refinancing stress 37",
-        "GearWatch: Oil-service CAPEX second wave 30"
+        "GearWatch: Global refinancing stress 50",
+        "GearWatch: Oil-service CAPEX second wave 29"
       ],
       "summary": "Latest relevant signal: U.S. reaffirms policy on Essequibo land boundary - Demerara Waves Online News- Guyana",
       "news": [
@@ -3887,7 +3916,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -3955,7 +3984,7 @@
       "scan_articles": 4,
       "sensor_status": "fresh",
       "sensors": {
-        "google_news": 26,
+        "google_news": 21,
         "gdelt": 0
       },
       "bot_moves": [],
@@ -3974,9 +4003,9 @@
       "b": "PAK",
       "origin": "auto-discovery",
       "relation_type": "cooperation",
-      "strategic_relevance": 42,
+      "strategic_relevance": 26,
       "discovered_at": "2026-12-05T10:53:55.404Z",
-      "evidence_score": 42.3,
+      "evidence_score": 26.1,
       "source_diversity": 4,
       "fresh_hits": 0,
       "domains": [
@@ -3997,7 +4026,7 @@
         "security_cooperation": 78,
         "deterrence": 58
       },
-      "score": 14,
+      "score": 11,
       "trend": 0,
       "summary": "Auto-discovered cooperation relationship. Latest: Pakistan PM Sharif offers to host peace talks between US and Iran",
       "news": [
@@ -4029,7 +4058,7 @@
       "scan_articles": 0,
       "sensor_status": "memory",
       "drivers": [
-        "auto-edge relevance 42",
+        "auto-edge relevance 26",
         "relation type cooperation",
         "source diversity 4",
         "Comtrade: HS27 energy-import dependence up to 5.2%"
@@ -4047,76 +4076,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
-      }
-    },
-    {
-      "id": "GBR-IRN",
-      "a": "GBR",
-      "b": "IRN",
-      "origin": "auto-discovery",
-      "relation_type": "mixed",
-      "strategic_relevance": 23,
-      "discovered_at": "2026-12-06T01:03:36.681Z",
-      "evidence_score": 23.4,
-      "source_diversity": 2,
-      "fresh_hits": 0,
-      "domains": [
-        "military"
-      ],
-      "vector": {
-        "diplomatic": 28,
-        "military": 53.8,
-        "territorial": 18,
-        "trade": 20,
-        "energy": 15,
-        "domestic": 18,
-        "information": 15
-      },
-      "restraints": {
-        "economic_interdependence": 27,
-        "alliance_mediation": 42,
-        "security_cooperation": 18,
-        "deterrence": 48
-      },
-      "score": 21,
-      "trend": 0,
-      "summary": "Auto-discovered mixed relationship. Latest: Iran asks Britain to help strike peace deal with Trump as war drags on: report",
-      "news": [
-        {
-          "title": "Iran asks Britain to help strike peace deal with Trump as war drags on: report",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaVpDaUhWaUF6QkNvaWJReGk3bmxLS3lncGlhZFZsbDF6VjMyMkNvbGJEMVVFWXdFOFdGZ1FEbE5zV2UyamprTTc5dkVrLTF5WVQxdjhxWnNLeDQ2dXQwOHNuRzFuNk1vLVVRX29QRnVSeGNnelNNQVEtM0pqVFRwU0FBQWNJdW82Q0ZkYnczbjFCM1NQb21VRF8zWnhqTjg?oc=5",
-          "seen": "Sat, 05 Dec 2026 16:48:00 GMT",
-          "source": "The Independent"
-        },
-        {
-          "title": "Iran asks Britain to help strike peace deal with Trump as war drags on: report",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDQ1YVItdDdzZkdLcWY2RFNCWlM0Rkxad0VWM3pDRnRHUWJhdUZWMlhWUDJqWDd6N0Rmb3VOVkpkV2Z5NmMyNUhRYnBUMnYtYi0xNk0wVnROWXl0Q01rekQ2eVBCdVFnOVV1bVlfVTltRW53VkxkN1ZUVGZ0MkFlS0lRUjFmMDM0bkJ5Rm9rdFdTX3YtU3MxSWc0bUZQOGhzcVFZb1FibERoOU9WdHJkaHZ0d3Y3c2c?oc=5",
-          "seen": "Sat, 05 Dec 2026 11:53:14 GMT",
-          "source": "Newswav"
-        }
-      ],
-      "scan_articles": 0,
-      "sensor_status": "memory",
-      "drivers": [
-        "auto-edge relevance 23",
-        "relation type mixed",
-        "source diversity 2"
-      ],
-      "bot_moves": [],
-      "dependencies": {
-        "trade": {
-          "a_on_b": 0.01,
-          "b_on_a": 0
-        },
-        "energy": {
-          "a_on_b": 0,
-          "b_on_a": 0
-        },
-        "period": "2025",
-        "coverage": 0.5,
-        "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.890Z"
+        "updated_at": "2026-12-08T08:19:27.296Z"
       }
     },
     {
@@ -4159,7 +4119,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.893Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Algeria sources 6.7% of observed imports and 51.0% of HS27 energy imports from Italy in the cached Comtrade period.",
       "news": [],
@@ -4212,7 +4172,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.893Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Azerbaijan sources 15.3% of observed imports and 68.5% of HS27 energy imports from Russia in the cached Comtrade period.",
       "news": [],
@@ -4265,7 +4225,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.893Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Armenia sources 36.7% of observed imports and 60.1% of HS27 energy imports from Russia in the cached Comtrade period.",
       "news": [],
@@ -4318,7 +4278,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.893Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Bosnia and Herzegovina sources 8.6% of observed imports and 25.5% of HS27 energy imports from Croatia in the cached Comtrade period.",
       "news": [],
@@ -4371,7 +4331,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Bosnia and Herzegovina sources 11.8% of observed imports and 29.1% of HS27 energy imports from Italy in the cached Comtrade period.",
       "news": [],
@@ -4423,7 +4383,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Canada sources 100.0% of observed imports and 4.3% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -4475,7 +4435,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Canada sources 100.0% of observed imports and 2.0% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -4527,7 +4487,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Canada sources 100.0% of observed imports and 0.0% of HS27 energy imports from Mexico in the cached Comtrade period.",
       "news": [],
@@ -4579,7 +4539,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Canada sources 98.2% of observed imports and 3.8% of HS27 energy imports from United Kingdom in the cached Comtrade period.",
       "news": [],
@@ -4631,7 +4591,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Congo sources 1.3% of observed imports and 29.7% of HS27 energy imports from DR Congo in the cached Comtrade period.",
       "news": [],
@@ -4683,7 +4643,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Congo sources 1.1% of observed imports and 31.2% of HS27 energy imports from Togo in the cached Comtrade period.",
       "news": [],
@@ -4735,7 +4695,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: DR Congo sources 34.4% of observed imports and 0.8% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -4788,7 +4748,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: DR Congo sources 12.1% of observed imports and 39.1% of HS27 energy imports from United Arab Emirates in the cached Comtrade period.",
       "news": [],
@@ -4841,7 +4801,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Denmark sources 11.5% of observed imports and 18.5% of HS27 energy imports from Sweden in the cached Comtrade period.",
       "news": [],
@@ -4894,7 +4854,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Finland sources 22.9% of observed imports and 39.3% of HS27 energy imports from Sweden in the cached Comtrade period.",
       "news": [],
@@ -4946,7 +4906,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Greece sources 4.9% of observed imports and 24.0% of HS27 energy imports from Iraq in the cached Comtrade period.",
       "news": [],
@@ -4999,7 +4959,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Guyana sources 11.8% of observed imports and 69.6% of HS27 energy imports from Trinidad and Tobago in the cached Comtrade period.",
       "news": [],
@@ -5051,7 +5011,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Lithuania sources 4.7% of observed imports and 28.8% of HS27 energy imports from Saudi Arabia in the cached Comtrade period.",
       "news": [],
@@ -5104,7 +5064,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Pakistan sources 10.7% of observed imports and 33.7% of HS27 energy imports from United Arab Emirates in the cached Comtrade period.",
       "news": [],
@@ -5156,7 +5116,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Qatar sources 2.3% of observed imports and 30.1% of HS27 energy imports from Kuwait in the cached Comtrade period.",
       "news": [],
@@ -5209,7 +5169,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Rwanda sources 6.5% of observed imports and 34.1% of HS27 energy imports from United Arab Emirates in the cached Comtrade period.",
       "news": [],
@@ -5261,7 +5221,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Saudi Arabia sources 2.6% of observed imports and 32.6% of HS27 energy imports from Egypt in the cached Comtrade period.",
       "news": [],
@@ -5313,7 +5273,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Slovenia sources 80.3% of observed imports and 0.0% of HS27 energy imports from Austria in the cached Comtrade period.",
       "news": [],
@@ -5365,7 +5325,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Slovenia sources 100.0% of observed imports and 1.0% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -5417,7 +5377,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Slovenia sources 59.6% of observed imports and 0.0% of HS27 energy imports from Croatia in the cached Comtrade period.",
       "news": [],
@@ -5469,7 +5429,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Slovenia sources 56.0% of observed imports and 0.0% of HS27 energy imports from Cyprus in the cached Comtrade period.",
       "news": [],
@@ -5522,7 +5482,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Slovenia sources 100.0% of observed imports and 8.2% of HS27 energy imports from Czechia in the cached Comtrade period.",
       "news": [],
@@ -5575,7 +5535,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Türkiye sources 11.6% of observed imports and 47.8% of HS27 energy imports from Russia in the cached Comtrade period.",
       "news": [],
@@ -5628,7 +5588,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Yemen sources 29.9% of observed imports and 100.0% of HS27 energy imports from United Arab Emirates in the cached Comtrade period.",
       "news": [],
@@ -5681,7 +5641,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Philippines sources 7.9% of observed imports and 19.7% of HS27 energy imports from South Korea in the cached Comtrade period.",
       "news": [],
@@ -5733,7 +5693,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Pakistan sources 31.4% of observed imports and 0.1% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -5786,7 +5746,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Japan sources 6.0% of observed imports and 20.7% of HS27 energy imports from Australia in the cached Comtrade period.",
       "news": [],
@@ -5838,7 +5798,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Congo sources 24.8% of observed imports and 4.7% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -5890,7 +5850,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Japan sources 4.3% of observed imports and 21.1% of HS27 energy imports from United Arab Emirates in the cached Comtrade period.",
       "news": [],
@@ -5943,7 +5903,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Ukraine sources 9.9% of observed imports and 16.1% of HS27 energy imports from Poland in the cached Comtrade period.",
       "news": [],
@@ -5995,7 +5955,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Saudi Arabia sources 27.5% of observed imports and 0.8% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -6048,7 +6008,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Pakistan sources 6.4% of observed imports and 17.6% of HS27 energy imports from Saudi Arabia in the cached Comtrade period.",
       "news": [],
@@ -6100,7 +6060,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: South Korea sources 4.3% of observed imports and 18.9% of HS27 energy imports from Saudi Arabia in the cached Comtrade period.",
       "news": [],
@@ -6152,7 +6112,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Qatar sources 2.5% of observed imports and 19.6% of HS27 energy imports from Oman in the cached Comtrade period.",
       "news": [],
@@ -6204,7 +6164,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Yemen sources 26.4% of observed imports and 0.1% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -6256,7 +6216,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: China sources 4.8% of observed imports and 17.6% of HS27 energy imports from Russia in the cached Comtrade period.",
       "news": [],
@@ -6308,7 +6268,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Pakistan sources 4.9% of observed imports and 17.6% of HS27 energy imports from Qatar in the cached Comtrade period.",
       "news": [],
@@ -6361,7 +6321,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Saudi Arabia sources 5.7% of observed imports and 16.5% of HS27 energy imports from United Arab Emirates in the cached Comtrade period.",
       "news": [],
@@ -6414,7 +6374,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Philippines sources 7.7% of observed imports and 14.8% of HS27 energy imports from Indonesia in the cached Comtrade period.",
       "news": [],
@@ -6466,7 +6426,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.299Z"
       },
       "summary": "Silent dependency edge: Serbia sources 3.0% of observed imports and 18.2% of HS27 energy imports from Russia in the cached Comtrade period.",
       "news": [],
@@ -6518,7 +6478,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Guyana sources 25.0% of observed imports and 0.1% of HS27 energy imports from Singapore in the cached Comtrade period.",
       "news": [],
@@ -6570,7 +6530,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Japan sources 23.6% of observed imports and 1.1% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -6622,7 +6582,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Japan sources 3.5% of observed imports and 17.2% of HS27 energy imports from Saudi Arabia in the cached Comtrade period.",
       "news": [],
@@ -6674,7 +6634,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Yemen sources 18.9% of observed imports and 4.6% of HS27 energy imports from Saudi Arabia in the cached Comtrade period.",
       "news": [],
@@ -6726,7 +6686,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Denmark sources 19.3% of observed imports and 4.2% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -6778,7 +6738,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Rwanda sources 23.4% of observed imports and 0.5% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -6830,7 +6790,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Algeria sources 22.3% of observed imports and 0.8% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -6882,7 +6842,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Saudi Arabia sources 1.3% of observed imports and 17.8% of HS27 energy imports from Russia in the cached Comtrade period.",
       "news": [],
@@ -6934,7 +6894,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Morocco sources 2.9% of observed imports and 16.5% of HS27 energy imports from Saudi Arabia in the cached Comtrade period.",
       "news": [],
@@ -6986,7 +6946,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: South Korea sources 22.5% of observed imports and 0.4% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -7038,7 +6998,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Ukraine sources 2.9% of observed imports and 15.7% of HS27 energy imports from Greece in the cached Comtrade period.",
       "news": [],
@@ -7091,7 +7051,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Germany sources 6.4% of observed imports and 12.7% of HS27 energy imports from Netherlands in the cached Comtrade period.",
       "news": [],
@@ -7144,7 +7104,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Congo sources 11.8% of observed imports and 8.1% of HS27 energy imports from Namibia in the cached Comtrade period.",
       "news": [],
@@ -7196,7 +7156,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Serbia sources 1.8% of observed imports and 16.1% of HS27 energy imports from Kazakhstan in the cached Comtrade period.",
       "news": [],
@@ -7249,7 +7209,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Armenia sources 5.3% of observed imports and 12.6% of HS27 energy imports from Iran in the cached Comtrade period.",
       "news": [],
@@ -7301,7 +7261,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Ukraine sources 20.3% of observed imports and 0.2% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -7353,7 +7313,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Azerbaijan sources 19.6% of observed imports and 0.2% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -7406,7 +7366,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: South Korea sources 5.1% of observed imports and 10.7% of HS27 energy imports from Australia in the cached Comtrade period.",
       "news": [],
@@ -7458,7 +7418,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Serbia sources 4.5% of observed imports and 10.9% of HS27 energy imports from Hungary in the cached Comtrade period.",
       "news": [],
@@ -7510,7 +7470,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Saudi Arabia sources 1.7% of observed imports and 12.8% of HS27 energy imports from Oman in the cached Comtrade period.",
       "news": [],
@@ -7562,7 +7522,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Greece sources 2.5% of observed imports and 12.0% of HS27 energy imports from Kazakhstan in the cached Comtrade period.",
       "news": [],
@@ -7614,7 +7574,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Algeria sources 4.3% of observed imports and 9.9% of HS27 energy imports from Russia in the cached Comtrade period.",
       "news": [],
@@ -7666,7 +7626,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: DR Congo sources 3.7% of observed imports and 10.2% of HS27 energy imports from Zambia in the cached Comtrade period.",
       "news": [],
@@ -7718,7 +7678,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Qatar sources 15.0% of observed imports and 0.7% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -7770,7 +7730,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Italy sources 1.3% of observed imports and 11.8% of HS27 energy imports from Azerbaijan in the cached Comtrade period.",
       "news": [],
@@ -7822,7 +7782,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Lithuania sources 13.9% of observed imports and 1.5% of HS27 energy imports from Poland in the cached Comtrade period.",
       "news": [],
@@ -7874,7 +7834,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Italy sources 14.4% of observed imports and 1.0% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -7926,7 +7886,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Serbia sources 15.4% of observed imports and 0.1% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -7978,7 +7938,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Finland sources 13.3% of observed imports and 1.8% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -8030,7 +7990,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Greece sources 2.2% of observed imports and 10.8% of HS27 energy imports from Libya in the cached Comtrade period.",
       "news": [],
@@ -8082,7 +8042,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Israel sources 15.4% of observed imports and 0.1% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -8134,7 +8094,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Rwanda sources 11.0% of observed imports and 3.4% of HS27 energy imports from Tanzania in the cached Comtrade period.",
       "news": [],
@@ -8186,7 +8146,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Guyana sources 1.8% of observed imports and 10.9% of HS27 energy imports from Suriname in the cached Comtrade period.",
       "news": [],
@@ -8238,7 +8198,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Spain sources 1.4% of observed imports and 11.2% of HS27 energy imports from Algeria in the cached Comtrade period.",
       "news": [],
@@ -8290,7 +8250,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Denmark sources 2.5% of observed imports and 10.0% of HS27 energy imports from United Kingdom in the cached Comtrade period.",
       "news": [],
@@ -8342,7 +8302,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Denmark sources 8.8% of observed imports and 4.7% of HS27 energy imports from Netherlands in the cached Comtrade period.",
       "news": [],
@@ -8394,7 +8354,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Ukraine sources 6.0% of observed imports and 6.8% of HS27 energy imports from Türkiye in the cached Comtrade period.",
       "news": [],
@@ -8446,7 +8406,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Canada sources 0.0% of observed imports and 11.6% of HS27 energy imports from Nigeria in the cached Comtrade period.",
       "news": [],
@@ -8498,7 +8458,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Lithuania sources 2.3% of observed imports and 9.7% of HS27 energy imports from United Kingdom in the cached Comtrade period.",
       "news": [],
@@ -8550,7 +8510,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Finland sources 14.2% of observed imports and 0.0% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -8602,7 +8562,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Armenia sources 14.0% of observed imports and 0.0% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -8654,7 +8614,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: China sources 3.4% of observed imports and 8.5% of HS27 energy imports from Malaysia in the cached Comtrade period.",
       "news": [],
@@ -8706,7 +8666,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Lithuania sources 12.9% of observed imports and 0.8% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -8758,7 +8718,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: South Korea sources 2.2% of observed imports and 9.4% of HS27 energy imports from United Arab Emirates in the cached Comtrade period.",
       "news": [],
@@ -8810,7 +8770,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Türkiye sources 13.6% of observed imports and 0.0% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -8862,7 +8822,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Lithuania sources 8.5% of observed imports and 4.0% of HS27 energy imports from Latvia in the cached Comtrade period.",
       "news": [],
@@ -8914,7 +8874,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Finland sources 6.5% of observed imports and 5.4% of HS27 energy imports from Estonia in the cached Comtrade period.",
       "news": [],
@@ -8966,7 +8926,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Germany sources 12.9% of observed imports and 0.1% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -9018,7 +8978,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Bosnia and Herzegovina sources 11.4% of observed imports and 1.3% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -9070,7 +9030,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Azerbaijan sources 9.6% of observed imports and 2.8% of HS27 energy imports from Türkiye in the cached Comtrade period.",
       "news": [],
@@ -9122,7 +9082,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Philippines sources 1.3% of observed imports and 9.5% of HS27 energy imports from Saudi Arabia in the cached Comtrade period.",
       "news": [],
@@ -9174,7 +9134,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Morocco sources 12.7% of observed imports and 0.2% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -9226,7 +9186,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Yemen sources 12.8% of observed imports and 0.0% of HS27 energy imports from Brazil in the cached Comtrade period.",
       "news": [],
@@ -9278,7 +9238,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Azerbaijan sources 0.6% of observed imports and 9.9% of HS27 energy imports from Turkmenistan in the cached Comtrade period.",
       "news": [],
@@ -9330,7 +9290,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Guyana sources 12.5% of observed imports and 0.2% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -9382,7 +9342,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Ukraine sources 1.7% of observed imports and 8.9% of HS27 energy imports from Lithuania in the cached Comtrade period.",
       "news": [],
@@ -9434,7 +9394,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Serbia sources 11.7% of observed imports and 0.7% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -9486,7 +9446,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Italy sources 1.0% of observed imports and 9.4% of HS27 energy imports from Libya in the cached Comtrade period.",
       "news": [],
@@ -9538,7 +9498,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Greece sources 11.3% of observed imports and 0.6% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -9590,7 +9550,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: United Kingdom sources 11.4% of observed imports and 0.5% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -9642,7 +9602,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: DR Congo sources 6.2% of observed imports and 4.6% of HS27 energy imports from South Africa in the cached Comtrade period.",
       "news": [],
@@ -9694,7 +9654,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Qatar sources 1.3% of observed imports and 8.6% of HS27 energy imports from Malaysia in the cached Comtrade period.",
       "news": [],
@@ -9746,7 +9706,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Rwanda sources 1.8% of observed imports and 8.0% of HS27 energy imports from Saudi Arabia in the cached Comtrade period.",
       "news": [],
@@ -9798,7 +9758,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Spain sources 11.1% of observed imports and 0.3% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -9850,7 +9810,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Bosnia and Herzegovina sources 10.8% of observed imports and 0.5% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -9902,7 +9862,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Philippines sources 7.9% of observed imports and 2.8% of HS27 energy imports from Japan in the cached Comtrade period.",
       "news": [],
@@ -9954,7 +9914,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Spain sources 11.0% of observed imports and 0.3% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -10006,7 +9966,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Spain sources 6.9% of observed imports and 3.6% of HS27 energy imports from Italy in the cached Comtrade period.",
       "news": [],
@@ -10058,7 +10018,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Congo sources 10.4% of observed imports and 0.0% of HS27 energy imports from Hong Kong in the cached Comtrade period.",
       "news": [],
@@ -10110,7 +10070,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Greece sources 8.6% of observed imports and 1.5% of HS27 energy imports from Italy in the cached Comtrade period.",
       "news": [],
@@ -10162,7 +10122,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Italy sources 10.2% of observed imports and 0.1% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -10214,7 +10174,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Yemen sources 10.3% of observed imports and 0.0% of HS27 energy imports from Russia in the cached Comtrade period.",
       "news": [],
@@ -10266,7 +10226,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Rwanda sources 7.5% of observed imports and 2.0% of HS27 energy imports from Kenya in the cached Comtrade period.",
       "news": [],
@@ -10318,7 +10278,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Qatar sources 5.6% of observed imports and 3.5% of HS27 energy imports from Italy in the cached Comtrade period.",
       "news": [],
@@ -10370,7 +10330,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: United Kingdom sources 8.4% of observed imports and 0.7% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -10422,7 +10382,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: South Korea sources 7.7% of observed imports and 1.1% of HS27 energy imports from Japan in the cached Comtrade period.",
       "news": [],
@@ -10474,7 +10434,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Türkiye sources 8.2% of observed imports and 0.3% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -10526,7 +10486,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Algeria sources 5.4% of observed imports and 2.3% of HS27 energy imports from Türkiye in the cached Comtrade period.",
       "news": [],
@@ -10578,7 +10538,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Armenia sources 8.2% of observed imports and 0.0% of HS27 energy imports from Vietnam in the cached Comtrade period.",
       "news": [],
@@ -10630,7 +10590,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Morocco sources 5.1% of observed imports and 2.3% of HS27 energy imports from Türkiye in the cached Comtrade period.",
       "news": [],
@@ -10682,7 +10642,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Pakistan sources 6.7% of observed imports and 0.5% of HS27 energy imports from Indonesia in the cached Comtrade period.",
       "news": [],
@@ -10734,7 +10694,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Denmark sources 7.2% of observed imports and 0.0% of HS27 energy imports from China in the cached Comtrade period.",
       "news": [],
@@ -10786,7 +10746,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Israel sources 6.8% of observed imports and 0.3% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -10838,7 +10798,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Germany sources 5.9% of observed imports and 0.7% of HS27 energy imports from Poland in the cached Comtrade period.",
       "news": [],
@@ -10890,7 +10850,7 @@
         "period": "2024",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Algeria sources 6.4% of observed imports and 0.0% of HS27 energy imports from Brazil in the cached Comtrade period.",
       "news": [],
@@ -10942,7 +10902,7 @@
         "period": "2025",
         "coverage": 0.5,
         "source": "UN Comtrade preview",
-        "updated_at": "2026-12-07T23:02:13.894Z"
+        "updated_at": "2026-12-08T08:19:27.300Z"
       },
       "summary": "Silent dependency edge: Morocco sources 5.4% of observed imports and 0.1% of HS27 energy imports from Germany in the cached Comtrade period.",
       "news": [],
@@ -10969,8 +10929,8 @@
         "energy",
         "shipping"
       ],
-      "score": 84,
-      "gearwatch_pressure": 8.6
+      "score": 85,
+      "gearwatch_pressure": 10
     },
     {
       "id": "SUEZ",
@@ -10984,8 +10944,8 @@
         "shipping",
         "trade"
       ],
-      "score": 73,
-      "gearwatch_pressure": 9.8
+      "score": 76,
+      "gearwatch_pressure": 12.2
     },
     {
       "id": "BAB",
@@ -10999,8 +10959,8 @@
         "shipping",
         "security"
       ],
-      "score": 71,
-      "gearwatch_pressure": 6.6
+      "score": 73,
+      "gearwatch_pressure": 8.1
     },
     {
       "id": "MALACCA",
@@ -11015,8 +10975,8 @@
         "trade",
         "energy"
       ],
-      "score": 57,
-      "gearwatch_pressure": 2.1
+      "score": 60,
+      "gearwatch_pressure": 4.4
     },
     {
       "id": "GIBRALTAR",
@@ -11051,138 +11011,74 @@
   ],
   "gearwatch": {
     "source": "jandromani/HolaInframundo",
-    "updated_at": "2026-12-07T08:10:04.214Z",
+    "updated_at": "2026-12-08T02:05:34.307Z",
     "headline": "GearWatch causal radar connected",
     "briefing": "",
     "mechanisms": [
       {
-        "id": "JAPAN_CARRY_UNWIND",
-        "label": "Japan carry unwind",
-        "score": 56,
-        "state": "ARMING",
-        "delta": 14,
-        "map": {
-          "domains": {
-            "trade": 0.2,
-            "domestic": 0.15
-          },
-          "pairs": [
-            "USA-CHN",
-            "CHN-TWN",
-            "PRK-KOR"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "trade": 0.2,
-            "domestic": 0.15
-          },
-          "pairs": [
-            "USA-CHN",
-            "CHN-TWN",
-            "PRK-KOR"
-          ]
-        }
-      },
-      {
         "id": "NUCLEAR_FUEL_SOVEREIGNTY",
         "label": "Nuclear fuel sovereignty",
+        "score": 74,
+        "state": "ARMING",
+        "delta": 24,
+        "map": {
+          "domains": {
+            "energy": 0.24,
+            "military": 0.12
+          },
+          "pairs": [
+            "USA-IRN",
+            "RUS-UKR",
+            "USA-CHN"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "energy": 0.24,
+            "military": 0.12
+          },
+          "pairs": [
+            "USA-IRN",
+            "RUS-UKR",
+            "USA-CHN"
+          ]
+        }
+      },
+      {
+        "id": "RARE_EARTH_MAGNET_SHORTAGE",
+        "label": "Rare-earth magnets",
         "score": 50,
         "state": "ARMING",
-        "delta": 5,
+        "delta": 15,
         "map": {
           "domains": {
-            "energy": 0.24,
-            "military": 0.12
-          },
-          "pairs": [
-            "USA-IRN",
-            "RUS-UKR",
-            "USA-CHN"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "energy": 0.24,
-            "military": 0.12
-          },
-          "pairs": [
-            "USA-IRN",
-            "RUS-UKR",
-            "USA-CHN"
-          ]
-        }
-      },
-      {
-        "id": "ROBOTICS_DECOUPLING",
-        "label": "Robotics decoupling",
-        "score": 43,
-        "state": "WATCH",
-        "delta": -1,
-        "map": {
-          "domains": {
-            "trade": 0.2,
-            "information": 0.08
+            "trade": 0.34,
+            "military": 0.16
           },
           "pairs": [
             "USA-CHN",
-            "CHN-TWN"
+            "CHN-TWN",
+            "IND-CHN"
           ]
         },
         "impact_map": {
           "domains": {
-            "trade": 0.2,
-            "information": 0.08
+            "trade": 0.34,
+            "military": 0.16
           },
           "pairs": [
             "USA-CHN",
-            "CHN-TWN"
-          ]
-        }
-      },
-      {
-        "id": "CRUDE_TANKER_DISLOCATION",
-        "label": "Crude tanker dislocation",
-        "score": 39,
-        "state": "WATCH",
-        "delta": -4,
-        "map": {
-          "domains": {
-            "energy": 0.38,
-            "trade": 0.24
-          },
-          "pairs": [
-            "USA-IRN",
-            "ISR-IRN"
-          ],
-          "chokes": [
-            "HORMUZ",
-            "SUEZ",
-            "BAB"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "energy": 0.38,
-            "trade": 0.24
-          },
-          "pairs": [
-            "USA-IRN",
-            "ISR-IRN"
-          ],
-          "chokes": [
-            "HORMUZ",
-            "SUEZ",
-            "BAB"
+            "CHN-TWN",
+            "IND-CHN"
           ]
         }
       },
       {
         "id": "GLOBAL_REFINANCING_STRESS",
         "label": "Global refinancing stress",
-        "score": 37,
-        "state": "WATCH",
-        "delta": 11,
+        "score": 50,
+        "state": "ARMING",
+        "delta": 13,
         "map": {
           "domains": {
             "trade": 0.22,
@@ -11205,6 +11101,72 @@
             "USA-CHN",
             "SRB-BIH",
             "VEN-GUY"
+          ]
+        }
+      },
+      {
+        "id": "CRUDE_TANKER_DISLOCATION",
+        "label": "Crude tanker dislocation",
+        "score": 45,
+        "state": "ARMING",
+        "delta": 6,
+        "map": {
+          "domains": {
+            "energy": 0.38,
+            "trade": 0.24
+          },
+          "pairs": [
+            "USA-IRN",
+            "ISR-IRN"
+          ],
+          "chokes": [
+            "HORMUZ",
+            "SUEZ",
+            "BAB"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "energy": 0.38,
+            "trade": 0.24
+          },
+          "pairs": [
+            "USA-IRN",
+            "ISR-IRN"
+          ],
+          "chokes": [
+            "HORMUZ",
+            "SUEZ",
+            "BAB"
+          ]
+        }
+      },
+      {
+        "id": "JAPAN_CARRY_UNWIND",
+        "label": "Japan carry unwind",
+        "score": 43,
+        "state": "WATCH",
+        "delta": -13,
+        "map": {
+          "domains": {
+            "trade": 0.2,
+            "domestic": 0.15
+          },
+          "pairs": [
+            "USA-CHN",
+            "CHN-TWN",
+            "PRK-KOR"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "trade": 0.2,
+            "domestic": 0.15
+          },
+          "pairs": [
+            "USA-CHN",
+            "CHN-TWN",
+            "PRK-KOR"
           ]
         }
       },
@@ -11213,7 +11175,7 @@
         "label": "Cheap-drone scaling",
         "score": 36,
         "state": "WATCH",
-        "delta": 10,
+        "delta": 0,
         "map": {
           "domains": {
             "military": 0.4
@@ -11236,33 +11198,13 @@
         }
       },
       {
-        "id": "RARE_EARTH_MAGNET_SHORTAGE",
-        "label": "Rare-earth magnets",
-        "score": 35,
+        "id": "STRATEGIC_ALUMINIUM",
+        "label": "Strategic aluminium",
+        "score": 32,
         "state": "WATCH",
         "delta": 2,
-        "map": {
-          "domains": {
-            "trade": 0.34,
-            "military": 0.16
-          },
-          "pairs": [
-            "USA-CHN",
-            "CHN-TWN",
-            "IND-CHN"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "trade": 0.34,
-            "military": 0.16
-          },
-          "pairs": [
-            "USA-CHN",
-            "CHN-TWN",
-            "IND-CHN"
-          ]
-        }
+        "map": null,
+        "impact_map": null
       },
       {
         "id": "MILITARY_ENERGY_AUTONOMY",
@@ -11274,288 +11216,61 @@
         "impact_map": null
       },
       {
-        "id": "DIESEL_REFINING_CRISIS",
-        "label": "Diesel / refining crisis",
-        "score": 30,
-        "state": "WATCH",
-        "delta": -1,
-        "map": {
-          "domains": {
-            "energy": 0.45,
-            "trade": 0.16
-          },
-          "pairs": [
-            "USA-IRN",
-            "RUS-UKR",
-            "ESP-MAR"
-          ],
-          "chokes": [
-            "HORMUZ",
-            "SUEZ"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "energy": 0.45,
-            "trade": 0.16
-          },
-          "pairs": [
-            "USA-IRN",
-            "RUS-UKR",
-            "ESP-MAR"
-          ],
-          "chokes": [
-            "HORMUZ",
-            "SUEZ"
-          ]
-        }
-      },
-      {
-        "id": "STRATEGIC_ALUMINIUM",
-        "label": "Strategic aluminium",
-        "score": 30,
-        "state": "WATCH",
-        "delta": 0,
-        "map": null,
-        "impact_map": null
-      },
-      {
-        "id": "COUNTER_UAS_COST_CURVE",
-        "label": "Counter-UAS cost curve",
-        "score": 30,
-        "state": "WATCH",
-        "delta": 7,
-        "map": {
-          "domains": {
-            "military": 0.34
-          },
-          "pairs": [
-            "RUS-UKR",
-            "ISR-IRN",
-            "USA-IRN"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "military": 0.34
-          },
-          "pairs": [
-            "RUS-UKR",
-            "ISR-IRN",
-            "USA-IRN"
-          ]
-        }
-      },
-      {
         "id": "BEHIND_METER_AI_POWER",
         "label": "Behind-the-meter AI power",
         "score": 30,
         "state": "WATCH",
-        "delta": -10,
+        "delta": 0,
         "map": null,
         "impact_map": null
       },
       {
-        "id": "OIL_SERVICE_CAPEX_SECOND_WAVE",
-        "label": "Oil-service CAPEX second wave",
-        "score": 30,
-        "state": "WATCH",
-        "delta": 0,
-        "map": {
-          "domains": {
-            "energy": 0.28,
-            "trade": 0.1
-          },
-          "pairs": [
-            "USA-IRN",
-            "VEN-GUY",
-            "ISR-IRN"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "energy": 0.28,
-            "trade": 0.1
-          },
-          "pairs": [
-            "USA-IRN",
-            "VEN-GUY",
-            "ISR-IRN"
-          ]
-        }
-      },
-      {
-        "id": "ROCKET_MOTOR_SHORTAGE",
-        "label": "Rocket motor bottleneck",
+        "id": "PRODUCT_TANKER_TONMILES",
+        "label": "Product tanker ton-miles",
         "score": 29,
         "state": "WATCH",
         "delta": 1,
         "map": {
           "domains": {
-            "military": 0.42
+            "trade": 0.35,
+            "energy": 0.2
           },
           "pairs": [
-            "RUS-UKR",
-            "ISR-IRN",
             "USA-IRN",
-            "PRK-KOR"
+            "ISR-IRN"
+          ],
+          "chokes": [
+            "HORMUZ",
+            "SUEZ",
+            "BAB"
           ]
         },
         "impact_map": {
           "domains": {
-            "military": 0.42
+            "trade": 0.35,
+            "energy": 0.2
           },
           "pairs": [
-            "RUS-UKR",
-            "ISR-IRN",
             "USA-IRN",
-            "PRK-KOR"
+            "ISR-IRN"
+          ],
+          "chokes": [
+            "HORMUZ",
+            "SUEZ",
+            "BAB"
           ]
         }
       },
       {
-        "id": "ENERGETICS_SHORTAGE",
-        "label": "Energetics / explosives shortage",
+        "id": "ROBOTICS_DECOUPLING",
+        "label": "Robotics decoupling",
         "score": 29,
         "state": "WATCH",
-        "delta": 6,
+        "delta": -14,
         "map": {
           "domains": {
-            "military": 0.4
-          },
-          "pairs": [
-            "RUS-UKR",
-            "ISR-IRN",
-            "USA-IRN"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "military": 0.4
-          },
-          "pairs": [
-            "RUS-UKR",
-            "ISR-IRN",
-            "USA-IRN"
-          ]
-        }
-      },
-      {
-        "id": "PRODUCT_TANKER_TONMILES",
-        "label": "Product tanker ton-miles",
-        "score": 28,
-        "state": "WATCH",
-        "delta": 11,
-        "map": {
-          "domains": {
-            "trade": 0.35,
-            "energy": 0.2
-          },
-          "pairs": [
-            "USA-IRN",
-            "ISR-IRN"
-          ],
-          "chokes": [
-            "HORMUZ",
-            "SUEZ",
-            "BAB"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "trade": 0.35,
-            "energy": 0.2
-          },
-          "pairs": [
-            "USA-IRN",
-            "ISR-IRN"
-          ],
-          "chokes": [
-            "HORMUZ",
-            "SUEZ",
-            "BAB"
-          ]
-        }
-      },
-      {
-        "id": "ROBOTICS_ACTUATOR_SCALE",
-        "label": "Robotics actuator scale",
-        "score": 25,
-        "state": "WATCH",
-        "delta": 0,
-        "map": null,
-        "impact_map": null
-      },
-      {
-        "id": "EUROPE_STRATEGIC_AUTONOMY",
-        "label": "European strategic autonomy",
-        "score": 23,
-        "state": "DORMANT",
-        "delta": -3,
-        "map": {
-          "domains": {
-            "military": 0.24,
-            "diplomatic": 0.17
-          },
-          "pairs": [
-            "RUS-UKR",
-            "ESP-MAR",
-            "GRC-TUR"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "military": 0.24,
-            "diplomatic": 0.17
-          },
-          "pairs": [
-            "RUS-UKR",
-            "ESP-MAR",
-            "GRC-TUR"
-          ]
-        }
-      },
-      {
-        "id": "ARSENAL_DEPLETION",
-        "label": "Arsenal depletion / replenishment",
-        "score": 19,
-        "state": "DORMANT",
-        "delta": 3,
-        "map": {
-          "domains": {
-            "military": 0.48,
-            "diplomatic": 0.12
-          },
-          "pairs": [
-            "RUS-UKR",
-            "ISR-IRN",
-            "USA-IRN",
-            "PRK-KOR"
-          ]
-        },
-        "impact_map": {
-          "domains": {
-            "military": 0.48,
-            "diplomatic": 0.12
-          },
-          "pairs": [
-            "RUS-UKR",
-            "ISR-IRN",
-            "USA-IRN",
-            "PRK-KOR"
-          ]
-        }
-      },
-      {
-        "id": "AI_TIME_TO_POWER",
-        "label": "AI time-to-power",
-        "score": 17,
-        "state": "DORMANT",
-        "delta": -3,
-        "map": {
-          "domains": {
-            "energy": 0.18,
-            "trade": 0.12
+            "trade": 0.2,
+            "information": 0.08
           },
           "pairs": [
             "USA-CHN",
@@ -11564,8 +11279,8 @@
         },
         "impact_map": {
           "domains": {
-            "energy": 0.18,
-            "trade": 0.12
+            "trade": 0.2,
+            "information": 0.08
           },
           "pairs": [
             "USA-CHN",
@@ -11574,50 +11289,40 @@
         }
       },
       {
-        "id": "UNDERWATER_SECURITY",
-        "label": "Mine / underwater security",
-        "score": 15,
-        "state": "DORMANT",
-        "delta": -15,
+        "id": "OIL_SERVICE_CAPEX_SECOND_WAVE",
+        "label": "Oil-service CAPEX second wave",
+        "score": 29,
+        "state": "WATCH",
+        "delta": -1,
         "map": {
           "domains": {
-            "military": 0.24,
-            "trade": 0.25
+            "energy": 0.28,
+            "trade": 0.1
           },
           "pairs": [
-            "RUS-UKR",
-            "CHN-TWN",
-            "CHN-PHL"
-          ],
-          "chokes": [
-            "SUEZ",
-            "MALACCA",
-            "BAB"
+            "USA-IRN",
+            "VEN-GUY",
+            "ISR-IRN"
           ]
         },
         "impact_map": {
           "domains": {
-            "military": 0.24,
-            "trade": 0.25
+            "energy": 0.28,
+            "trade": 0.1
           },
           "pairs": [
-            "RUS-UKR",
-            "CHN-TWN",
-            "CHN-PHL"
-          ],
-          "chokes": [
-            "SUEZ",
-            "MALACCA",
-            "BAB"
+            "USA-IRN",
+            "VEN-GUY",
+            "ISR-IRN"
           ]
         }
       },
       {
         "id": "LNG_REROUTING",
         "label": "LNG rerouting",
-        "score": 11,
-        "state": "DORMANT",
-        "delta": -9,
+        "score": 28,
+        "state": "WATCH",
+        "delta": 17,
         "map": {
           "domains": {
             "energy": 0.5,
@@ -11654,20 +11359,284 @@
         }
       },
       {
-        "id": "CEYHAN_BYPASS",
-        "label": "Ceyhan / Kurdistan bypass",
-        "score": 9,
-        "state": "DORMANT",
-        "delta": -1,
+        "id": "COUNTER_UAS_COST_CURVE",
+        "label": "Counter-UAS cost curve",
+        "score": 27,
+        "state": "WATCH",
+        "delta": -3,
+        "map": {
+          "domains": {
+            "military": 0.34
+          },
+          "pairs": [
+            "RUS-UKR",
+            "ISR-IRN",
+            "USA-IRN"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "military": 0.34
+          },
+          "pairs": [
+            "RUS-UKR",
+            "ISR-IRN",
+            "USA-IRN"
+          ]
+        }
+      },
+      {
+        "id": "UNDERWATER_SECURITY",
+        "label": "Mine / underwater security",
+        "score": 27,
+        "state": "WATCH",
+        "delta": 12,
+        "map": {
+          "domains": {
+            "military": 0.24,
+            "trade": 0.25
+          },
+          "pairs": [
+            "RUS-UKR",
+            "CHN-TWN",
+            "CHN-PHL"
+          ],
+          "chokes": [
+            "SUEZ",
+            "MALACCA",
+            "BAB"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "military": 0.24,
+            "trade": 0.25
+          },
+          "pairs": [
+            "RUS-UKR",
+            "CHN-TWN",
+            "CHN-PHL"
+          ],
+          "chokes": [
+            "SUEZ",
+            "MALACCA",
+            "BAB"
+          ]
+        }
+      },
+      {
+        "id": "AI_GHOST_DEMAND",
+        "label": "AI ghost demand",
+        "score": 27,
+        "state": "WATCH",
+        "delta": 27,
         "map": null,
         "impact_map": null
       },
       {
+        "id": "ARSENAL_DEPLETION",
+        "label": "Arsenal depletion / replenishment",
+        "score": 24,
+        "state": "DORMANT",
+        "delta": 5,
+        "map": {
+          "domains": {
+            "military": 0.48,
+            "diplomatic": 0.12
+          },
+          "pairs": [
+            "RUS-UKR",
+            "ISR-IRN",
+            "USA-IRN",
+            "PRK-KOR"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "military": 0.48,
+            "diplomatic": 0.12
+          },
+          "pairs": [
+            "RUS-UKR",
+            "ISR-IRN",
+            "USA-IRN",
+            "PRK-KOR"
+          ]
+        }
+      },
+      {
+        "id": "ROCKET_MOTOR_SHORTAGE",
+        "label": "Rocket motor bottleneck",
+        "score": 24,
+        "state": "DORMANT",
+        "delta": -5,
+        "map": {
+          "domains": {
+            "military": 0.42
+          },
+          "pairs": [
+            "RUS-UKR",
+            "ISR-IRN",
+            "USA-IRN",
+            "PRK-KOR"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "military": 0.42
+          },
+          "pairs": [
+            "RUS-UKR",
+            "ISR-IRN",
+            "USA-IRN",
+            "PRK-KOR"
+          ]
+        }
+      },
+      {
+        "id": "DIESEL_REFINING_CRISIS",
+        "label": "Diesel / refining crisis",
+        "score": 23,
+        "state": "DORMANT",
+        "delta": -7,
+        "map": {
+          "domains": {
+            "energy": 0.45,
+            "trade": 0.16
+          },
+          "pairs": [
+            "USA-IRN",
+            "RUS-UKR",
+            "ESP-MAR"
+          ],
+          "chokes": [
+            "HORMUZ",
+            "SUEZ"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "energy": 0.45,
+            "trade": 0.16
+          },
+          "pairs": [
+            "USA-IRN",
+            "RUS-UKR",
+            "ESP-MAR"
+          ],
+          "chokes": [
+            "HORMUZ",
+            "SUEZ"
+          ]
+        }
+      },
+      {
+        "id": "ROBOTICS_ACTUATOR_SCALE",
+        "label": "Robotics actuator scale",
+        "score": 23,
+        "state": "DORMANT",
+        "delta": -2,
+        "map": null,
+        "impact_map": null
+      },
+      {
+        "id": "ENERGETICS_SHORTAGE",
+        "label": "Energetics / explosives shortage",
+        "score": 22,
+        "state": "DORMANT",
+        "delta": -7,
+        "map": {
+          "domains": {
+            "military": 0.4
+          },
+          "pairs": [
+            "RUS-UKR",
+            "ISR-IRN",
+            "USA-IRN"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "military": 0.4
+          },
+          "pairs": [
+            "RUS-UKR",
+            "ISR-IRN",
+            "USA-IRN"
+          ]
+        }
+      },
+      {
+        "id": "CEYHAN_BYPASS",
+        "label": "Ceyhan / Kurdistan bypass",
+        "score": 19,
+        "state": "DORMANT",
+        "delta": 10,
+        "map": null,
+        "impact_map": null
+      },
+      {
+        "id": "EUROPE_STRATEGIC_AUTONOMY",
+        "label": "European strategic autonomy",
+        "score": 16,
+        "state": "DORMANT",
+        "delta": -7,
+        "map": {
+          "domains": {
+            "military": 0.24,
+            "diplomatic": 0.17
+          },
+          "pairs": [
+            "RUS-UKR",
+            "ESP-MAR",
+            "GRC-TUR"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "military": 0.24,
+            "diplomatic": 0.17
+          },
+          "pairs": [
+            "RUS-UKR",
+            "ESP-MAR",
+            "GRC-TUR"
+          ]
+        }
+      },
+      {
+        "id": "AI_TIME_TO_POWER",
+        "label": "AI time-to-power",
+        "score": 15,
+        "state": "DORMANT",
+        "delta": -2,
+        "map": {
+          "domains": {
+            "energy": 0.18,
+            "trade": 0.12
+          },
+          "pairs": [
+            "USA-CHN",
+            "CHN-TWN"
+          ]
+        },
+        "impact_map": {
+          "domains": {
+            "energy": 0.18,
+            "trade": 0.12
+          },
+          "pairs": [
+            "USA-CHN",
+            "CHN-TWN"
+          ]
+        }
+      },
+      {
         "id": "ATLANTIC_BARREL_PREMIUM",
         "label": "Atlantic barrels replace Gulf supply",
-        "score": 7,
+        "score": 12,
         "state": "DORMANT",
-        "delta": -16,
+        "delta": 5,
         "map": null,
         "impact_map": null
       },
@@ -11676,15 +11645,6 @@
         "label": "Cyber to physical infrastructure",
         "score": 4,
         "state": "DORMANT",
-        "delta": -1,
-        "map": null,
-        "impact_map": null
-      },
-      {
-        "id": "AI_GHOST_DEMAND",
-        "label": "AI ghost demand",
-        "score": 0,
-        "state": "UNKNOWN",
         "delta": 0,
         "map": null,
         "impact_map": null
@@ -11692,29 +11652,6 @@
     ]
   },
   "history": [
-    {
-      "at": "2026-10-20T17:18:49.327Z",
-      "scores": {
-        "ESP-MAR": 65,
-        "MAR-DZA": 65,
-        "USA-IRN": 82,
-        "ISR-IRN": 81,
-        "CHN-TWN": 84,
-        "USA-CHN": 62,
-        "CHN-PHL": 67,
-        "RUS-UKR": 96,
-        "PRK-KOR": 73,
-        "IND-PAK": 65,
-        "IND-CHN": 61,
-        "SRB-BIH": 56,
-        "GRC-TUR": 51,
-        "ARM-AZE": 58,
-        "COD-RWA": 64,
-        "VEN-GUY": 61,
-        "ETH-ERI": 56
-      },
-      "global_risk": 79
-    },
     {
       "at": "2026-10-20T20:41:21.994Z",
       "scores": {
@@ -15555,14 +15492,37 @@
         "ETH-ERI": 54
       },
       "global_risk": 79
+    },
+    {
+      "at": "2026-12-08T08:18:32.091Z",
+      "scores": {
+        "ESP-MAR": 61,
+        "MAR-DZA": 62,
+        "USA-IRN": 81,
+        "ISR-IRN": 81,
+        "CHN-TWN": 84,
+        "USA-CHN": 62,
+        "CHN-PHL": 67,
+        "RUS-UKR": 96,
+        "PRK-KOR": 74,
+        "IND-PAK": 62,
+        "IND-CHN": 56,
+        "SRB-BIH": 53,
+        "GRC-TUR": 49,
+        "ARM-AZE": 57,
+        "COD-RWA": 63,
+        "VEN-GUY": 63,
+        "ETH-ERI": 54
+      },
+      "global_risk": 79
     }
   ],
   "news_quality": {
     "gate": "actors-or-specific-topic",
-    "updated_at": "2026-12-07T23:01:38.953Z",
+    "updated_at": "2026-12-08T08:18:39.476Z",
     "pairs_with_relevant_news": 17,
-    "total_accepted": 66,
-    "total_dropped": 66
+    "total_accepted": 72,
+    "total_dropped": 75
   },
   "political_calendar": {
     "updated_at": "2026-09-07",
@@ -15576,7 +15536,7 @@
         "confirmed": true,
         "impact": 68,
         "source": "https://www.val.se/english/future-elections/2026-elections---the-riksdag-and-regional-and-municipal-councils",
-        "days_to_event": -85,
+        "days_to_event": -86,
         "pressure": 0,
         "status": "confirmed"
       },
@@ -15589,7 +15549,7 @@
         "confirmed": true,
         "impact": 62,
         "source": "https://odihr.osce.org/odihr/elections",
-        "days_to_event": -78,
+        "days_to_event": -79,
         "pressure": 0,
         "status": "confirmed"
       },
@@ -15602,7 +15562,7 @@
         "confirmed": true,
         "impact": 82,
         "source": "https://www.maroc.ma/fr/elections-legislatives-marocaines-2026",
-        "days_to_event": -75,
+        "days_to_event": -76,
         "pressure": 0,
         "status": "confirmed"
       },
@@ -15615,7 +15575,7 @@
         "confirmed": true,
         "impact": 58,
         "source": "https://odihr.osce.org/odihr/elections",
-        "days_to_event": -65,
+        "days_to_event": -66,
         "pressure": 0,
         "status": "confirmed"
       },
@@ -15628,7 +15588,7 @@
         "confirmed": true,
         "impact": 78,
         "source": "https://www.izbori.ba/?CategoryID=183&Id=6034&Lang=6",
-        "days_to_event": -64,
+        "days_to_event": -65,
         "pressure": 0,
         "status": "confirmed"
       },
@@ -15642,7 +15602,7 @@
         "confirmed": false,
         "impact": 84,
         "source": "https://www.reuters.com/world/serbias-government-propose-dissolving-parliament-an-election-report-says-2026-09-07/",
-        "days_to_event": -50,
+        "days_to_event": -51,
         "pressure": 0,
         "status": "window"
       },
@@ -15655,7 +15615,7 @@
         "confirmed": true,
         "impact": 62,
         "source": "https://www.parliament.bg/en/news/ID/6600",
-        "days_to_event": -43,
+        "days_to_event": -44,
         "pressure": 0,
         "status": "confirmed"
       },
@@ -15668,39 +15628,39 @@
         "confirmed": true,
         "impact": 74,
         "source": "https://odihr.osce.org/odihr/elections",
-        "days_to_event": -34,
+        "days_to_event": -35,
         "pressure": 0,
         "status": "confirmed"
       }
     ]
   },
   "auto_discovery": {
-    "updated_at": "2026-12-07T23:01:39.604Z",
+    "updated_at": "2026-12-08T08:18:40.272Z",
     "memory_version": 2,
     "catalog_countries": 250,
-    "articles_scanned": 50,
-    "candidate_edges": 5,
-    "active_auto_edges": 2,
-    "total_edges": 19,
+    "articles_scanned": 80,
+    "candidate_edges": 4,
+    "active_auto_edges": 1,
+    "total_edges": 18,
     "threshold": 20,
     "types": {
       "rivalry": 0,
-      "mixed": 1,
+      "mixed": 0,
       "cooperation": 1
     }
   },
   "dependency_graph": {
-    "updated_at": "2026-12-07T23:02:13.895Z",
+    "updated_at": "2026-12-08T08:19:27.301Z",
     "source": "UN Comtrade preview API",
     "cache_ttl_days": 7,
     "failure_cooldown_hours": 12,
     "trade_edge_threshold_pct": 5,
     "energy_edge_threshold_pct": 8,
     "reporters_cached": 32,
-    "reporters_refreshed": 0,
-    "reporters_failed": 4,
-    "reporters_in_cooldown": 4,
-    "relationships_enriched": 17,
+    "reporters_refreshed": 1,
+    "reporters_failed": 3,
+    "reporters_in_cooldown": 7,
+    "relationships_enriched": 16,
     "exposure_edges_created": 131,
     "remaining_candidate_reporters": 9,
     "note": "Dependency edges are typed EXPOSURE, not tensions. They appear when bilateral import share >=5% or HS27 energy share >=8%. Fetch rotation skips rate-limited reporters temporarily."
@@ -15790,7 +15750,7 @@
         "hottest_front": "ESP-MAR",
         "hottest_score": 61
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.337Z",
       "mode": "deterministic-utility"
     },
     "MAR": {
@@ -15862,7 +15822,7 @@
         "hottest_front": "MAR-DZA",
         "hottest_score": 62
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.337Z",
       "mode": "deterministic-utility"
     },
     "DZA": {
@@ -15934,7 +15894,7 @@
         "hottest_front": "MAR-DZA",
         "hottest_score": 62
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.337Z",
       "mode": "deterministic-utility"
     },
     "USA": {
@@ -15965,7 +15925,7 @@
           "type": "NARRATIVE_CONTROL",
           "target": "IRN",
           "front": "USA-IRN",
-          "utility": 41,
+          "utility": 42,
           "effects": {
             "domestic": -1,
             "information": 1
@@ -15991,7 +15951,7 @@
         "hottest_front": "USA-IRN",
         "hottest_score": 81
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "IRN": {
@@ -16033,7 +15993,7 @@
           "type": "NARRATIVE_CONTROL",
           "target": "USA",
           "front": "USA-IRN",
-          "utility": 41,
+          "utility": 42,
           "effects": {
             "domestic": -1,
             "information": 1
@@ -16048,7 +16008,7 @@
         "hottest_front": "USA-IRN",
         "hottest_score": 81
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "ISR": {
@@ -16121,7 +16081,7 @@
         "hottest_front": "ISR-IRN",
         "hottest_score": 81
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "CHN": {
@@ -16208,7 +16168,7 @@
         "hottest_front": "CHN-TWN",
         "hottest_score": 84
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "TWN": {
@@ -16287,7 +16247,7 @@
         "hottest_front": "CHN-TWN",
         "hottest_score": 84
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "PHL": {
@@ -16359,7 +16319,7 @@
         "hottest_front": "CHN-PHL",
         "hottest_score": 67
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "RUS": {
@@ -16438,7 +16398,7 @@
         "hottest_front": "RUS-UKR",
         "hottest_score": 96
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "UKR": {
@@ -16525,7 +16485,7 @@
         "hottest_front": "RUS-UKR",
         "hottest_score": 96
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "PRK": {
@@ -16589,7 +16549,7 @@
         "hottest_front": "PRK-KOR",
         "hottest_score": 74
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "KOR": {
@@ -16676,7 +16636,7 @@
         "hottest_front": "PRK-KOR",
         "hottest_score": 74
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "IND": {
@@ -16729,7 +16689,7 @@
           "type": "NARRATIVE_CONTROL",
           "target": "PAK",
           "front": "IND-PAK",
-          "utility": 35,
+          "utility": 36,
           "effects": {
             "domestic": -1,
             "information": 1
@@ -16755,7 +16715,7 @@
         "hottest_front": "IND-PAK",
         "hottest_score": 62
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "PAK": {
@@ -16823,7 +16783,7 @@
           "type": "NARRATIVE_CONTROL",
           "target": "IND",
           "front": "IND-PAK",
-          "utility": 35,
+          "utility": 36,
           "effects": {
             "domestic": -1,
             "information": 1
@@ -16838,7 +16798,7 @@
         "hottest_front": "IND-PAK",
         "hottest_score": 62
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "SRB": {
@@ -16894,7 +16854,7 @@
         "hottest_front": "SRB-BIH",
         "hottest_score": 53
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "BIH": {
@@ -16950,7 +16910,7 @@
         "hottest_front": "SRB-BIH",
         "hottest_score": 53
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "COD": {
@@ -17022,7 +16982,7 @@
         "hottest_front": "COD-RWA",
         "hottest_score": 63
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "RWA": {
@@ -17033,7 +16993,7 @@
         "security": 64,
         "economy": 70,
         "energy": 85,
-        "stability": 38,
+        "stability": 37,
         "influence": 42,
         "domestic": 32
       },
@@ -17079,7 +17039,7 @@
           "type": "DEESCALATE_CHANNEL",
           "target": "COD",
           "front": "COD-RWA",
-          "utility": 45,
+          "utility": 44,
           "effects": {
             "diplomatic": -5,
             "mediation": 5
@@ -17094,7 +17054,7 @@
         "hottest_front": "COD-RWA",
         "hottest_score": 63
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "VEN": {
@@ -17136,7 +17096,7 @@
         "hottest_front": "VEN-GUY",
         "hottest_score": 63
       },
-      "generated_at": "2026-12-07T23:02:13.928Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "GUY": {
@@ -17197,7 +17157,7 @@
         "hottest_front": "VEN-GUY",
         "hottest_score": 63
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "GRC": {
@@ -17242,7 +17202,7 @@
         "hottest_front": "GRC-TUR",
         "hottest_score": 49
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "TUR": {
@@ -17302,7 +17262,7 @@
         "hottest_front": "GRC-TUR",
         "hottest_score": 49
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "ARM": {
@@ -17369,7 +17329,7 @@
         "hottest_front": "ARM-AZE",
         "hottest_score": 57
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "AZE": {
@@ -17436,7 +17396,7 @@
         "hottest_front": "ARM-AZE",
         "hottest_score": 57
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "ETH": {
@@ -17460,7 +17420,7 @@
         "hottest_front": "ETH-ERI",
         "hottest_score": 54
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "ERI": {
@@ -17484,37 +17444,7 @@
         "hottest_front": "ETH-ERI",
         "hottest_score": 54
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
-      "mode": "deterministic-utility"
-    },
-    "GBR": {
-      "country": "GBR",
-      "name": "United Kingdom",
-      "posture": "OPPORTUNISTIC",
-      "utility_weights": {
-        "security": 50,
-        "economy": 58,
-        "energy": 41,
-        "stability": 41,
-        "influence": 41,
-        "domestic": 28
-      },
-      "goals": [
-        {
-          "id": "diversify_trade",
-          "priority": 68,
-          "value": 11.4
-        }
-      ],
-      "next_moves": [],
-      "constraints": {
-        "election_pressure": 0,
-        "trade_dependency": 11.4,
-        "energy_dependency": 0.7,
-        "hottest_front": "CAN-GBR",
-        "hottest_score": 34
-      },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "ITA": {
@@ -17559,7 +17489,7 @@
         "hottest_front": "DZA-ITA",
         "hottest_score": 29
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "HRV": {
@@ -17583,7 +17513,7 @@
         "hottest_front": "HRV-SVN",
         "hottest_score": 33
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "CAN": {
@@ -17628,7 +17558,7 @@
         "hottest_front": "CAN-CHN",
         "hottest_score": 34
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "DEU": {
@@ -17673,7 +17603,7 @@
         "hottest_front": "CAN-DEU",
         "hottest_score": 34
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "MEX": {
@@ -17697,7 +17627,37 @@
         "hottest_front": "CAN-MEX",
         "hottest_score": 34
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
+      "mode": "deterministic-utility"
+    },
+    "GBR": {
+      "country": "GBR",
+      "name": "United Kingdom",
+      "posture": "OPPORTUNISTIC",
+      "utility_weights": {
+        "security": 50,
+        "economy": 58,
+        "energy": 41,
+        "stability": 41,
+        "influence": 40,
+        "domestic": 28
+      },
+      "goals": [
+        {
+          "id": "diversify_trade",
+          "priority": 68,
+          "value": 11.4
+        }
+      ],
+      "next_moves": [],
+      "constraints": {
+        "election_pressure": 0,
+        "trade_dependency": 11.4,
+        "energy_dependency": 0.7,
+        "hottest_front": "CAN-GBR",
+        "hottest_score": 34
+      },
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "COG": {
@@ -17742,7 +17702,7 @@
         "hottest_front": "COG-TGO",
         "hottest_score": 22
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.338Z",
       "mode": "deterministic-utility"
     },
     "TGO": {
@@ -17766,7 +17726,7 @@
         "hottest_front": "COG-TGO",
         "hottest_score": 22
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.339Z",
       "mode": "deterministic-utility"
     },
     "ARE": {
@@ -17790,7 +17750,7 @@
         "hottest_front": "ARE-YEM",
         "hottest_score": 34
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.339Z",
       "mode": "deterministic-utility"
     },
     "DNK": {
@@ -17835,7 +17795,7 @@
         "hottest_front": "DNK-SWE",
         "hottest_score": 17
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.339Z",
       "mode": "deterministic-utility"
     },
     "SWE": {
@@ -17859,7 +17819,7 @@
         "hottest_front": "FIN-SWE",
         "hottest_score": 25
       },
-      "generated_at": "2026-12-07T23:02:13.929Z",
+      "generated_at": "2026-12-08T08:19:27.339Z",
       "mode": "deterministic-utility"
     },
     "FIN": {
@@ -17904,7 +17864,7 @@
         "hottest_front": "FIN-SWE",
         "hottest_score": 25
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.339Z",
       "mode": "deterministic-utility"
     },
     "IRQ": {
@@ -17928,7 +17888,7 @@
         "hottest_front": "GRC-IRQ",
         "hottest_score": 19
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.339Z",
       "mode": "deterministic-utility"
     },
     "TTO": {
@@ -17952,7 +17912,7 @@
         "hottest_front": "GUY-TTO",
         "hottest_score": 34
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.339Z",
       "mode": "deterministic-utility"
     },
     "LTU": {
@@ -17997,7 +17957,7 @@
         "hottest_front": "LTU-SAU",
         "hottest_score": 21
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.339Z",
       "mode": "deterministic-utility"
     },
     "SAU": {
@@ -18042,7 +18002,7 @@
         "hottest_front": "EGY-SAU",
         "hottest_score": 22
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.339Z",
       "mode": "deterministic-utility"
     },
     "QAT": {
@@ -18087,7 +18047,7 @@
         "hottest_front": "KWT-QAT",
         "hottest_score": 21
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.339Z",
       "mode": "deterministic-utility"
     },
     "KWT": {
@@ -18111,7 +18071,7 @@
         "hottest_front": "KWT-QAT",
         "hottest_score": 21
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "EGY": {
@@ -18135,7 +18095,7 @@
         "hottest_front": "EGY-SAU",
         "hottest_score": 22
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "SVN": {
@@ -18180,7 +18140,7 @@
         "hottest_front": "AUT-SVN",
         "hottest_score": 34
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "AUT": {
@@ -18204,7 +18164,7 @@
         "hottest_front": "AUT-SVN",
         "hottest_score": 34
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "CYP": {
@@ -18228,7 +18188,7 @@
         "hottest_front": "CYP-SVN",
         "hottest_score": 31
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "CZE": {
@@ -18252,7 +18212,7 @@
         "hottest_front": "CZE-SVN",
         "hottest_score": 34
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "YEM": {
@@ -18297,7 +18257,7 @@
         "hottest_front": "ARE-YEM",
         "hottest_score": 34
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "JPN": {
@@ -18342,7 +18302,7 @@
         "hottest_front": "CHN-JPN",
         "hottest_score": 19
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "AUS": {
@@ -18366,7 +18326,7 @@
         "hottest_front": "AUS-JPN",
         "hottest_score": 18
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "POL": {
@@ -18390,7 +18350,7 @@
         "hottest_front": "POL-UKR",
         "hottest_score": 16
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "OMN": {
@@ -18414,7 +18374,7 @@
         "hottest_front": "OMN-QAT",
         "hottest_score": 17
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "IDN": {
@@ -18438,7 +18398,7 @@
         "hottest_front": "IDN-PHL",
         "hottest_score": 16
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "SGP": {
@@ -18462,7 +18422,7 @@
         "hottest_front": "GUY-SGP",
         "hottest_score": 20
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "NLD": {
@@ -18486,7 +18446,7 @@
         "hottest_front": "DEU-NLD",
         "hottest_score": 15
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "NAM": {
@@ -18510,7 +18470,7 @@
         "hottest_front": "COG-NAM",
         "hottest_score": 14
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "KAZ": {
@@ -18534,7 +18494,7 @@
         "hottest_front": "KAZ-SRB",
         "hottest_score": 16
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "HUN": {
@@ -18558,7 +18518,7 @@
         "hottest_front": "HUN-SRB",
         "hottest_score": 14
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "ZMB": {
@@ -18582,7 +18542,7 @@
         "hottest_front": "COD-ZMB",
         "hottest_score": 14
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "LBY": {
@@ -18606,7 +18566,7 @@
         "hottest_front": "GRC-LBY",
         "hottest_score": 14
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "TZA": {
@@ -18630,7 +18590,7 @@
         "hottest_front": "RWA-TZA",
         "hottest_score": 14
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "SUR": {
@@ -18654,7 +18614,7 @@
         "hottest_front": "GUY-SUR",
         "hottest_score": 14
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "NGA": {
@@ -18678,7 +18638,7 @@
         "hottest_front": "CAN-NGA",
         "hottest_score": 14
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "MYS": {
@@ -18702,7 +18662,7 @@
         "hottest_front": "CHN-MYS",
         "hottest_score": 13
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "LVA": {
@@ -18726,7 +18686,7 @@
         "hottest_front": "LTU-LVA",
         "hottest_score": 13
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "EST": {
@@ -18750,7 +18710,7 @@
         "hottest_front": "EST-FIN",
         "hottest_score": 12
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "BRA": {
@@ -18774,7 +18734,7 @@
         "hottest_front": "BRA-YEM",
         "hottest_score": 15
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "TKM": {
@@ -18798,7 +18758,7 @@
         "hottest_front": "AZE-TKM",
         "hottest_score": 14
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "ZAF": {
@@ -18822,7 +18782,7 @@
         "hottest_front": "COD-ZAF",
         "hottest_score": 12
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "HKG": {
@@ -18846,7 +18806,7 @@
         "hottest_front": "COG-HKG",
         "hottest_score": 14
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "KEN": {
@@ -18870,7 +18830,7 @@
         "hottest_front": "KEN-RWA",
         "hottest_score": 13
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     },
     "VNM": {
@@ -18894,12 +18854,12 @@
         "hottest_front": "ARM-VNM",
         "hottest_score": 13
       },
-      "generated_at": "2026-12-07T23:02:13.930Z",
+      "generated_at": "2026-12-08T08:19:27.340Z",
       "mode": "deterministic-utility"
     }
   },
   "country_brain": {
-    "updated_at": "2026-12-07T23:02:13.930Z",
+    "updated_at": "2026-12-08T08:19:27.340Z",
     "countries": 75,
     "llm_enabled": false,
     "method": "utility-weighted deterministic strategy; optional LLM rationale"
